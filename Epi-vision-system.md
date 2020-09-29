@@ -33,18 +33,11 @@ Right = 00:22:82:ff:ff:30 g_ether.dev_addr=00:22:82:ff:ff:32
 ```
 ssh pi@raspberrypi.local
 ```
-8. Add key for uv4l
+8. Add key and repo for uv4l (www.linux-projects.org)
 ```
 curl http://www.linux-projects.org/listing/uv4l_repo/lpkey.asc | sudo apt-key add -
-```
-9. Add www.linux-projects.org repo
-```
 echo "deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/stretch stretch main" | sudo tee -a /etc/apt/sources.list
-sudo nano /etc/apt/sources.list
 ```
-Add
-`deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/stretch stretch main`
-
 10. Install uv4l
 ```
 sudo apt-get update
