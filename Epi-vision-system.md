@@ -39,6 +39,7 @@ curl http://www.linux-projects.org/listing/uv4l_repo/lpkey.asc | sudo apt-key ad
 ```
 9. Add www.linux-projects.org repo
 ```
+echo "deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/stretch stretch main" | sudo tee -a /etc/apt/sources.list
 sudo nano /etc/apt/sources.list
 ```
 Add
