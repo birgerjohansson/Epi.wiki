@@ -44,3 +44,37 @@ sudo apt-get update
 sudo apt-get upgrade -y
 sudo apt-get install -y uv4l uv4l-raspicam uv4l-raspicam-extras uv4l-server uv4l-uvc uv4l-xscreen uv4l-mjpegstream uv4l-dummy uv4l-raspidisp
 ```
+10. Set static IP
+```
+sudo nano /etc/dhcpcd.conf
+```
+Add:
+(LeftEye)
+```
+interface usb0
+
+static ip_address=192.168.20.2/24
+static routers=192.168.20.1
+static domain_name_servers=8.8.8.8
+```
+
+(RightEye)
+```
+interface usb0
+
+static ip_address=192.168.30.2/24
+static routers=192.168.30.1
+static domain_name_servers=8.8.8.8
+```
+11. Change raspberry pi zero settings
+```
+sudo raspi-config
+```
+Change:
+```
+Host: RightEye
+Camera on
+SPI ON
+```
+
+Reboot
