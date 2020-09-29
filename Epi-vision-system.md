@@ -77,4 +77,40 @@ Camera on
 SPI ON
 ```
 
-Reboot
+12. Change the settings of the uv4l
+```
+sudo nano /etc/uv4l/uv4l-raspicam.conf 
+```
+Change the following parameters
+
+```
+##################################
+# raspicam driver options
+##################################
+encoding = h264
+width = 640
+height = 640
+framerate = 45 
+...
+### image settings options:
+iso = 800
+exposure = fixedfps
+flicker = off
+awb = auto
+imgfx = none
+shutter-speed = 100
+```
+
+13. Reboot
+
+14. Set static IP on computer for network device RNDIS/Ethernet Gadget
+```
+192.168.20.1 (LeftEye)
+192.168.30.1 (RightEye)
+```
+
+Connect to uv4l server to test the configuration
+```
+http://LeftEye.local:8080 
+http://RightEye.local:8080
+```
