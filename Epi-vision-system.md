@@ -38,7 +38,7 @@ ssh pi@raspberrypi.local
 curl http://www.linux-projects.org/listing/uv4l_repo/lpkey.asc | sudo apt-key add -
 echo "deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/stretch stretch main" | sudo tee -a /etc/apt/sources.list
 ```
-10. Install uv4l
+9. Install uv4l
 ```
 sudo apt-get update
 sudo apt-get upgrade -y
