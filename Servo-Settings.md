@@ -27,3 +27,17 @@ CW Angle Limit 1800
 CCW Angle Limit 2200
 PID?
 ```
+
+```
+ID 2 (Left Pupil)
+Baudrate 1
+Return delay time 10
+CW Angle Limit 530
+CCW Angle Limit 790
+
+ID 3 (Right Pupil)
+Baudrate 1
+Return delay time 10
+CW Angle Limit 450
+CCW Angle Limit 710
+```
