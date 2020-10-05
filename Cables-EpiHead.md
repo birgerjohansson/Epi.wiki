@@ -11,10 +11,10 @@
 * Connector 2: Micro USB Left Angle (7.5cm) Startech USBAUB3MLA
 ### USB Hub to Dynamixel Power board hub 7.6V
 * Connector 1: Right Angle USB A (10cm) Deltaco USB2-103
-* Connector 2: Micro USB Left Angle (7.5cm) Startech USBAUB3MLA
+* Connector 2: Micro USB Left Angle (7.5cm) Startech UUSBAUB3MLA
 ### USB Hub to Fadecandy board
 * Connector 1: Right Angle USB A (17cm) Deltaco USB2-103
-* Connector 2: Mini USB Left Angle (7.5cm) Startech USB2HABM3LA
+* Connector 2: Mini USB Left Angle (7.5cm) Startech UUSB2HABM3LA
 ### USB Hub to Speaker (charging)
 * Connector 1: Right Angle USB A (17cm) Deltaco USB2-103
 * Connector 2: Micro USB Right Angle (32cm) Startech USBAUB1MRA
