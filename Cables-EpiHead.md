@@ -35,7 +35,10 @@
 * Red/blue 1mm 6cm 
 ### 7,6V DC/DC converter to Dynamixel power board hub
 * Red/blue 1mm 21cm 
-### 5V DC/DC converter to Dynamixel power board hub
+### 12V DC/DC converter to Dynamixel power board hub
 * Red/blue 1mm 28cm
-?? 
+### 5V DC/DC converter to JST 2 pin plug (Fadecandy board)
+* Red/blue 1mm 32 cm
+
+Rest of Fadecandy?
 
