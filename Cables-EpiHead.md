@@ -22,11 +22,15 @@
 ***
 
 ### Dynamixel Power borad hub to XL320 7.6V (left eye)?
-* Connector 1: 
-* Connector 2: 
+* Connector 1: JST EHR-03 9.5cm
+* Connector 2: JST 3 pin SM Plug 17cm
+
+B (To XL 320)
+* Connector 1: JST 3 pin SM Plug 18cm
+* Connector 1: JST MOLEX 51065-0300 8cm
+
 ### Dynamixel Power borad hub to MX106 12V (Neck)
-* Connector 1: 
-* Connector 2: 
+Dynamixel cable
 
 ***
 ### 12V DC power port to 7.6V DC/DC converter
