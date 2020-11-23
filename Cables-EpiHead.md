@@ -21,7 +21,7 @@
 
 ***
 
-### Dynamixel Power borad hub to XL320 7.6V (left eye)?
+### Dynamixel Power borad hub to XL320 7.6V (left eye)
 * Connector 1: JST EHR-03 9.5cm
 * Connector 2: JST 3 pin SM Plug 17cm
 
