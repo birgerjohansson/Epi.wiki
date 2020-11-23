@@ -44,5 +44,4 @@ Dynamixel cable
 ### 5V DC/DC converter to JST 2 pin plug (Fadecandy board)
 * Red/blue 1mm 32 cm
 
-Rest of Fadecandy?
 
