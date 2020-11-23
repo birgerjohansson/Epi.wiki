@@ -42,6 +42,6 @@ Dynamixel cable
 ### 12V DC/DC converter to Dynamixel power board hub
 * Red/blue 1mm 28cm
 ### 5V DC/DC converter to JST 2 pin plug (Fadecandy board)
-* Red/blue 1mm 32 cm
+* JST 2 pin red/blue 1mm 18 cm
 
 
