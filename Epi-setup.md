@@ -38,7 +38,7 @@ RightEye
 255.255.255.0
 ```
 
-5. [Complie Dynamixel SDK ](https://github.com/ROBOTIS-GIT/DynamixelSDK).
+4. [Complie Dynamixel SDK ](https://github.com/ROBOTIS-GIT/DynamixelSDK).
 
 OSX instructions:
 ```
