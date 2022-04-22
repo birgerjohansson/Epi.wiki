@@ -8,4 +8,9 @@
 ## 3D printing
 [3D-models](https://github.com/birgerjohansson/Epi)  
 
-## 
+## Building
+[Build instructions](https://github.com/birgerjohansson/Epi/wiki/Build-Instruction)
+[Cables](https://github.com/birgerjohansson/Epi/wiki/Cables-EpiHead)
+[Epi vision system](https://github.com/birgerjohansson/Epi/wiki/Epi-vision-system)
+[Set low latency serial communication](https://github.com/birgerjohansson/Epi/wiki/Set-low-latency-serial-communication)
+
