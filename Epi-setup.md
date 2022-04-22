@@ -43,7 +43,7 @@ Speaker name: X-mini WE
 
 5. [Complie Dynamixel SDK ](https://github.com/ROBOTIS-GIT/DynamixelSDK).
 
-MAC instructions:
+OSX instructions:
 ```
 git clone https://github.com/ROBOTIS-GIT/DynamixelSDK.git
 cd DynamixelSDK/c++/build/Mac
