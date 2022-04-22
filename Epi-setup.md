@@ -38,9 +38,6 @@ RightEye
 255.255.255.0
 ```
 
-4. To connect to the blue tooth speaker.
-Speaker name: X-mini WE
-
 5. [Complie Dynamixel SDK ](https://github.com/ROBOTIS-GIT/DynamixelSDK).
 
 OSX instructions:
