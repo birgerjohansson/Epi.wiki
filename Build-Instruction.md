@@ -1,4 +1,4 @@
-# Epi Head Build Instructions
+# Epi Torso Build Instructions (Work in progress)
 
 # Hardware:
 
