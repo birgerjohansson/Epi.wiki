@@ -42,7 +42,7 @@ RightEye
 
 OSX instructions:
 ```
-git clone https://github.com/birgerjohansson/Epi.git
+git clone https://github.com/birgerjohansson/DynamixelSDK.git
 cd DynamixelSDK/c++/build/Mac
 make
 sudo make install
