@@ -38,11 +38,11 @@ RightEye
 255.255.255.0
 ```
 
-4. [Complie Dynamixel SDK ](https://github.com/ROBOTIS-GIT/DynamixelSDK).
+4. [Complie a modified Dynamixel SDK ](https://github.com/ROBOTIS-GIT/DynamixelSDK).
 
 OSX instructions:
 ```
-git clone https://github.com/ROBOTIS-GIT/DynamixelSDK.git
+git clone https://github.com/birgerjohansson/Epi.git
 cd DynamixelSDK/c++/build/Mac
 make
 sudo make install
