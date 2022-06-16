@@ -36,3 +36,4 @@ Open safari and enter this adress to open the experiment user interface
 ![Ikaros user interfacel](https://github.com/birgerjohansson/Epi/blob/master/Images/Safari_Ikaros.png?raw=true)
 
 
+More about the user interface
