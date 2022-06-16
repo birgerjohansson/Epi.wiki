@@ -1,3 +1,12 @@
+The kext driver from FTDI allow change of latency
+
+The beta driver works if it resigned. Tested and using with the robots.
+
+Maybe there is a work around without resigning.
+https://openbci.com/forum/index.php?p=/discussion/3108/ftdi-fix-for-macbook-m1
+
+
+
 ### OSX 10.11.6:
 
 Turn off kext security
