@@ -1,18 +1,18 @@
 _This instruction will give step by step instruction for running a wizard of Oz experiment using an Epi robot from [Cognitive robotics lab](https://www.crl.lu.se)_
-## Connect the robot
-### 1. Connect the power supply to the robot
+# Connect the robot
+### 1. Connect the power supply
 Use the standard 12V power supply.
 
 ### 2. Connect the USB cables
-1. Connect a cable from the computer to the USB connector located by the power port on the robot.
-This will give you control of all the robot actuators and sensors except the camera in the right eye.
+* Connect a cable from the computer to the USB connector located by the power port on the robot. This will give you control of all the robot actuators and sensors except the camera in the right eye.
 
-2. (Optinal)
-Connect a cable from the computer to the USB connector located by the power port on the robot.
-This will give you control of all the robot actuators and sensors except the camera in the right eye.
+* (Optional)
+Connect a cable from the computer to the other USB connector of the robot. This give you access to the right eye camera.
+
+![Epi connections](https://github.com/birgerjohansson/Epi/blob/master/Images/EpiTorso_connectors.png?raw=true)
 
 
-## Start the experiment
+# Start the experiment
 ### 1. Open a terminal
 
 Click the Launchpad icon in the Dock, type Terminal in the search field, then click Terminal.
@@ -33,6 +33,6 @@ Open safari and enter this adress to open the experiment user interface
 
 `127.0.0.1:8000`
 
-![Ikaros terminal](https://github.com/birgerjohansson/Epi/blob/master/Images/Safari_Ikaros.png?raw=true)
+![Ikaros user interfacel](https://github.com/birgerjohansson/Epi/blob/master/Images/Safari_Ikaros.png?raw=true)
 
 
