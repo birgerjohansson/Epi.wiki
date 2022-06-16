@@ -4,7 +4,7 @@
 [Start](https://github.com/birgerjohansson/Epi/wiki/Epi-start) 
 
 ## Wizard of Oz experiment
-[Step by Step instruction](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-running-a-wizard-of-Oz-experiment)  
+[Step by step instruction](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-running-a-wizard-of-Oz-experiment)  
 [User interface](https://github.com/birgerjohansson/Epi/wiki/User-interface)
 
 ## Troubleshooting
