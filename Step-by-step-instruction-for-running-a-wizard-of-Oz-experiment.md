@@ -1,5 +1,18 @@
 _This instruction will give step by step instruction for running a wizard of Oz experiment using an Epi robot from [Cognitive robotics lab](https://www.crl.lu.se)_
+## Connect the robot
+### 1. Connect the power supply to the robot
+Use the standard 12V power supply.
 
+### 2. Connect the USB cables
+1. Connect a cable from the computer to the USB connector located by the power port on the robot.
+This will give you control of all the robot actuators and sensors except the camera in the right eye.
+
+2. (Optinal)
+Connect a cable from the computer to the USB connector located by the power port on the robot.
+This will give you control of all the robot actuators and sensors except the camera in the right eye.
+
+
+## Start the experiment
 ### 1. Open a terminal
 
 Click the Launchpad icon in the Dock, type Terminal in the search field, then click Terminal.
