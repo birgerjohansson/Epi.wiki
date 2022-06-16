@@ -1,3 +1,5 @@
+_This instruction will give step by step instruction for running a wizard of Oz experiment using an Epi robot from [Cognitive robotics lab](https://www.crl.lu.se)_
+
 ### 1. Open a terminal.
 
 Click the Launchpad icon in the Dock, type Terminal in the search field, then click Terminal.
