@@ -24,7 +24,7 @@ A (from power board)
 * Connector 2: JST 3 pin SM Plug 17cm
 B (to xl-32)
 * Connector 1: JST 3 pin SM Plug 18cm
-* Connector 1: JST MOLEX 51065-0300 8cm
+* Connector 2: JST MOLEX 51065-0300 8cm
 ### 8. Dynamixel Power borad hub to MX106 12V (Neck)
 * Dynamixel cable
 ### 9. 12V DC power port to 7.6V DC/DC converter
@@ -37,3 +37,8 @@ B (to xl-32)
 * Red/blue 1mm 28cm
 ### 13. 5V DC/DC converter to JST 2 pin plug (Fadecandy board)
 * JST 2 pin red/blue 1mm 18 cm
+
+<img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorsoCablesFront.jpg" alt="Front" width="600"/>
+
+<br/>
+<img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorsoCablesBack.jpg" alt="Back" width="600"/>
