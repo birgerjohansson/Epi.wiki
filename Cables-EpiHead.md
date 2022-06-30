@@ -16,7 +16,7 @@
 * Connector 1: USB A Right Angle (15cm) Deltaco USB2-102A
 * Connector 2: Mini USB Left Angle (32cm) Startech UUSB2HABM3LA
 ### 6. USB Hub to Speaker
-* Connector 1: (25cm?) 
+* Connector 1: (25cm) 
 * Connector 2: USB A Right Angle (15cm) Deltaco USB2-102A
 ### 7. Dynamixel Power borad hub to XL320 7.6V (left eye)
 A (from power board)
