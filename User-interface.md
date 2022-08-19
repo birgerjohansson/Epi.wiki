@@ -2,7 +2,7 @@
 
 
 
-This is the standard user interface for running a wizard of Oz experiment using the episode robot.
+This is the standard user interface for running a wizard of Oz experiment using the Epi robot.
 ![Standard user interface](https://github.com/birgerjohansson/Epi/blob/master/Images/Safari_Ikaros.png?raw=true)
 
 ### Experiment user interface 
