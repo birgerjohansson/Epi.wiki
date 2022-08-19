@@ -34,7 +34,3 @@ Open safari and enter this adress to open the experiment user interface
 `127.0.0.1:8000`
 
 
-
-
-
-[More about the user interface](https://github.com/birgerjohansson/Epi/wiki/User-interface)
