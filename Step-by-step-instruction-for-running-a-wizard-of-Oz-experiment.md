@@ -21,7 +21,7 @@ Click the Launchpad icon in the Dock, type Terminal in the search field, then cl
 
 Copy and paste this command into the terminal.
 
-`/Users/epi/Code/ikaros/Bin/ikaros /Users/epi/Code/ikaros/Robots/Epi/ExperimentSetup.ikg -t -r25 EpiNamne=EpiOrange`
+`/Users/epi/Code/ikaros/Bin/ikaros /Users/epi/Code/ikaros/Robots/Epi/ExperimentSetup.ikg -t -r25 EpiName=EpiOrange`
 
 Change the last argument of the command to match your Epi.
 
