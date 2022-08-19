@@ -33,7 +33,6 @@ Open safari and enter this adress to open the experiment user interface
 
 `127.0.0.1:8000`
 
-![Ikaros user interfacel](https://github.com/birgerjohansson/Epi/blob/master/Images/Safari_Ikaros.png?raw=true)
 
 
 
