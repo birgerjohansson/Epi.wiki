@@ -1,10 +1,10 @@
 
+## Wizard of Oz experiment
+[Step by step instruction](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-running-a-wizard-of-Oz-experiment)  
+
 ## Setup and run Epi
 [Setup](https://github.com/birgerjohansson/Epi/wiki/Epi-setup)  
 [Start](https://github.com/birgerjohansson/Epi/wiki/Epi-start) 
-
-## Wizard of Oz experiment
-[Step by step instruction](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-running-a-wizard-of-Oz-experiment)  
 
 ## Troubleshooting
 [Tips and tricks](https://github.com/birgerjohansson/Epi/wiki/Epi-tips-and-tricks)  
