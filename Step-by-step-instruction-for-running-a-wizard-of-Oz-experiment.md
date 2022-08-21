@@ -25,7 +25,7 @@ Copy and paste this command into the terminal.
 
 Change the last argument of the command to match your Epi.
 
-![Ikaros terminal](https://github.com/birgerjohansson/Epi/blob/master/Images/Terminal_Ikaros.png?raw=true)
+<!--![Ikaros terminal](https://github.com/birgerjohansson/Epi/blob/master/Images/Terminal_Ikaros.png?raw=true)-->
 
 ### 3. Open the user interface
 
