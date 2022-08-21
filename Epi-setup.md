@@ -1,3 +1,5 @@
+_If you are using one of the Epi robot kits from [Cognitive robotics lab](https://www.crl.lu.se) these instructions has already been applied._
+
 1. [Compile the fadecandy server for controlling the LED](https://github.com/scanlime/fadecandy).
 
 
