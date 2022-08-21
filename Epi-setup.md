@@ -16,7 +16,9 @@ CPPFLAGS += -m64 -DHAVE_POLL_H
 
 Start the server:
 
-```./fadecandy/server/fcserver```
+```
+./fadecandy/server/fcserver
+```
 
 2. [Set low latency serial communication](https://github.com/birgerjohansson/Epi/wiki/Set-low-latency-serial-communication).
 
