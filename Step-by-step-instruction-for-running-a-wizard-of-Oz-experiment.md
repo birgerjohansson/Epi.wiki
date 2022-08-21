@@ -1,4 +1,4 @@
-_This instruction will give step by step instruction for running a wizard of Oz experiment using an Epi robot from [Cognitive robotics lab](https://www.crl.lu.se)_
+_This instruction will give step by step instruction for running a [wizard of Oz](https://en.wikipedia.org/wiki/Wizard_of_Oz_experiment)  experiment using an Epi robot from [Cognitive robotics lab](https://www.crl.lu.se)_
 # Connect the robot
 ### 1. Connect the power supply
 Use the standard 12V power supply.
