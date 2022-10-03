@@ -1,3 +1,11 @@
+1. Add the threaded insert on the XXX part. Picture and size. 18x M4 10x M5
+2. Fill part XXX with something heavy. Then add part XXX with part XXX.
+6 M4x10 Bolts
+3. Attach the keystone frame. 6 M3x6 
+
+
+
+
 # Epi Torso Build Instructions (Work in progress)
 
 # Hardware:
