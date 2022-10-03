@@ -6,7 +6,8 @@
 4. Mount 12V Dynamixel Board on part XX and part x.. 4 st M3x8. Add cables between U2D2 and Dynamixel power board and and cable to the first servo.
 5. Mount 7.6V Dynamixel board. 4 st M3x8. Add cable between U2D2 and Dynamixel power board. Attach the mounted boards to part XXX. 2st M3x8
 6. Add Power regulator 4st M3x8. Tune the regulator to 7.6V. Add the second power regulator and set it to 5V 4st M3x8. Attach the power boards to part XXX. 2 st M3x8.
-7. 
+7. Solder cables to power connector. Mount it and connect the cables to the 7.6V Power DC/DC board. Connect cables between powerboards. Connect the 7.6V to Dynamixel 7.6V board. Connect 12V to Dynamixel 12V board.  
+8
 
 
  
