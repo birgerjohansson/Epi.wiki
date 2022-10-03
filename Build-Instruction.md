@@ -1,7 +1,15 @@
 1. Add the threaded insert on the XXX part. Picture and size. 18x M4 10x M5
 2. Fill part XXX with something heavy. Then add part XXX with part XXX.
 6 M4x10 Bolts
-3. Attach the keystone frame. 6 M3x6 
+3A. Attach the keystone frame. 6 M3x6 
+3B. Attach cable ties and part XX and XX 3 st M3x6
+4. Mount 12V Dynamixel Board on part XX and part x.. 4 st M3x8. Add cables between U2D2 and Dynamixel power board and and cable to the first servo.
+5. Mount 7.6V Dynamixel board. 4 st M3x8. Add cable between U2D2 and Dynamixel power board. Attach the mounted boards to part XXX. 2st M3x8
+6. Add Power regulator 4st M3x8. Tune the regulator to 7.6V. Add the second power regulator and set it to 5V 4st M3x8. Attach the power boards to part XXX. 2 st M3x8.
+7. 
+
+
+ 
 
 
 
