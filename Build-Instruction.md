@@ -9,7 +9,7 @@
 7. Solder cables to power connector. Mount it and connect the cables to the 7.6V Power DC/DC board. Connect cables between powerboards. Connect the 7.6V to Dynamixel 7.6V board. Connect 12V to Dynamixel 12V board.  
 8. Mount HKXXX to Servo 1. 8st M2.5x4. Mount the HKXX to the second MX-106. 10 M2.5x4. And add the servos to Part XXX 8 st M2.5X8.
 9. Mount Servo 1 to Part XX. 8st m2.5x12
-10. Shorten USB Hub cable and attach it to Keystone Usb connector. (Behöver bild)
+10. Shorten USB Hub cable and attach it to Keystone Usb connector.
 11. Shorten and attach angle USB cable to USB Hub 1. (behöver bild)
 
 
