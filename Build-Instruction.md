@@ -11,12 +11,19 @@
 9. Mount Servo 1 to Part XX. 8st m2.5x12
 10. Shorten USB Hub cable and attach it to Keystone Usb connector.
 11. Shorten and attach angle USB cable to USB Hub 1.
-12. Add insert and mount vertical head
-13. Build fade candy board. Add an inser and mount Fadecandy board with part XXX.
+12. Add insert and mount vertical head. 2st M4x8.
+13. Build fade candy board. Add an inser and mount Fadecandy board with part XXX. 1st MXXXXX?
 14. Build Eyes.
-...
-...
-14
+14A. Solder cables on fade candy led ring. Hot glue the cables for stability. Mount fade candy led ring to part XXX.
+14B. Hot glow the spy camera on part XXX. Make sure the camera is rotated as in the picture. Connect the spy camera to the raspberry pi zero. Mount the raspberry pi zero using a M3x6.
+14C. Build the iris mechanics. Connect all the blade to part XXX. Put the part XX and the blade into part XXX. Then attach part XXX and use a M3x4 to keep the parts together.
+14D. Mount part XXX to Servo MX28
+14E. Add the iris mechanics to part XXXX.
+14F. Insert the part XX into part XXX. 
+14G. Add part xxx and the servo motor. And servo cable.
+14H. Add backplate 2 M2.5x8 4 M2.5x10
+15. Mount the eye on partX. 4st M2.5x6
+
 
 
 
