@@ -26,11 +26,18 @@
 16. Build right eye and mount partX. 4st M2.5x8. Connect servo with cable X
 17. Create month using part X and LED strip. Hot glue. 
 18. mount on part X
+19. Shorten speaker cable and add angle usb connector. Inserts! Mount speaker mount and attach the speaker. Connect the USB to the USB Front hub.
+20. Add cable between pupil motor 1 and 2
+21. Cable Dynamixel board to XL320.
+22. Cable 5v to fade candy
+23. USB cable to fade candy 
+23. USB to camera left
+24. Camera right
+25. Connect Dynamixel board to MX 106 1. TO mx196 2 to MX28 mx 28
 
 
-##. Shorten speaker cable and add angle usb connector. Mount speaker mount and attach the speaker.
-
-
+Cables
+20. 
 
 
 
