@@ -35,10 +35,10 @@
 24. Camera right
 25. Connect Dynamixel board to MX 106 1. TO mx196 2 to MX28 mx 28
 26. Connect fade candy board to all LED. 1. 
-
-Cables
-20. 
-
+27. Put möbeltass under the robot.
+28. Mount part XXX and part XX using m4?
+29. Mount head 
+30 mount the ears
 
 
 
