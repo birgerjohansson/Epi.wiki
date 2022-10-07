@@ -40,78 +40,53 @@
 29. Mount head 
 30. Mount the ears
 
-
-
-
- 
-# Software etc.
-Upgrade MX-106 servos to 2.0
-Upgrade MX-28 servos to 2.0
-
-
-
-
-# Epi Torso Build Instructions (Work in progress)
- 
-# Hardware:
-
-* 2x Robotis Dynamixel MX-106 
-* 2x Robotis Dynamixel MX-28
-* 2x Robotis Dynamixel XL320
-* 2x Robotis U2D2
-* 2x Robotis U2D2 Power Hub Board
-* 2x DFRobot Step-down DC-DC Power Converter 25W
-* 2x ZAP Micro Hub 4x USB2.0
-* Fadecandy board
-* 2x Raspberry zero
-* 2x Adafruit Zero Spy Camera for Raspberry Pi Zero
-* 2x SD card
-
-## USB Cables
-
-### 1. USB port to Left eye (raspberry zero)
-* Connector 1: None 
-* Connector 2: Micro USB Right Angle Startech USBAUB1MRA (37cm)
-### 2. USB Hub to Right eye (raspberry zero) 
-* Connector 1: USB A Right Angle (10cm) Deltaco USB2-102A
-* Connector 2: Micro USB Right Angle (33cm) Startech USBAUB1MRA
-### 3. USB Hub to Dynamixel Power board hub 12V
-* Connector 1: USB A Right Angle (10cm) Deltaco USB2-102A
-* Connector 2: Micro USB Left Angle (9.5cm) Startech USBAUB3MLA
-### 4. USB Hub to Dynamixel Power board hub 7.6V
-* Connector 1: USB A Right Angle (10cm) Deltaco USB2-102A
-* Connector 2: Micro USB Right Angle (7.5cm) Startech UUSBAUB3MLA
-### 5. USB Hub to Fadecandy board
-* Connector 1: USB A Right Angle (15cm) Deltaco USB2-102A
-* Connector 2: Mini USB Left Angle (32cm) Startech UUSB2HABM3LA
-### 6. USB Hub to Speaker
-* Connector 1: (25cm) 
-* Connector 2: USB A Right Angle (15cm) Deltaco USB2-102A
-### 7. Dynamixel Power borad hub to XL320 7.6V (left eye)
-A (from power board)
-* Connector 1: JST EHR-03 (9.5cm)
-* Connector 2: JST 3 pin SM Plug (17cm)
-B (to xl-32)
-* Connector 1: JST 3 pin SM Plug (18cm)
-* Connector 2: JST MOLEX 51065-0300 (8cm)
-### 8. Dynamixel Power borad hub to MX106 12V (Neck)
-* Dynamixel cable
-### 9. 12V DC power port to 7.6V DC/DC converter
-* Red/blue (1mm 7cm) 
-### 10. 7,6V DC/DC converter to 5V DC/DC converter
-* Red/blue (1mm 6cm)
-### 11. 7,6V DC/DC converter to Dynamixel power board hub
-* Red/blue (1mm 21cm) 
-### 12. 12V DC/DC converter to Dynamixel power board hub
-* Red/blue (1mm 28cm)
-### 13. 5V DC/DC converter to JST 2 pin plug (Fadecandy board)
-* JST 2 pin red/blue (1mm 18cm)
-### 14. USB HUB to USB HUB
-* Connector 1: USB Hub cable (7cm)
-* Connector 2: USB A Right Angle (3.5cm) Deltaco USB2-102A
+## Cables
+| Number | Description | Connector 1 | Length | Connector 2 | Length |
+| ------ | ---- | ----------- | ------ | ----------- | ------ |
+| 1      | USB connector to left eye (Raspberry PI zero)| Keystone USB connector | NA | Micro USB Right Angle Startech USBAUB1MRA | 37cm | 
+| 2      | USB Hub to right eye (Raspberry PI zero) | USB A: Right Angle Deltaco USB2-102A | 10cm | Micro USB Right Angle Startech USBAUB1MRA | 33cm | 
+| 3      | USB Hub to Dynamixel power board hub 12V | USB A: Right Angle Deltaco USB2-102A | 10cm | Micro USB Right Angle Startech USBAUB1MRA | 9.5cm | 
+| 4      | USB Hub to Dynamixel power board hub 7.6V | USB A: Right Angle Deltaco USB2-102A | 10cm | Micro USB Right Angle Startech USBAUB1MRA | 7.5cm | 
+| 5      | USB Hub to Fadecandy board | USB A: Right Angle Deltaco USB2-102A | 15cm | Mini USB Left Angle (32cm) Startech UUSB2HABM3LA | 32cm | 
+| 6      | USB Hub to speaker | NA | 25cm | USB A: Right Angle Deltaco USB2-102A | 15cm | 
+| 7A      | Dynamixel Power board hub to XL320 7.6V (left eye) | JST EHR-03 | 9.5 | JST 3 pin SM Plug | 17cm | 
+| 7B      | Dynamixel Power board hub to XL320 7.6V (left eye) | JST 3 pin SM Plug | 18 | JST MOLEX 51065-0300 | 8cm | 
+| 8      | Dynamixel Power board hub to MX106 12V (Neck) | Dynamixel cable | XX | NA | NA | 
+| 9      | 12V DC power port to 7.6V DC/DC converter | red/blue (1mm) | 7cm | NA | NA | 
+| 10      | 7,6V DC/DC converter to 5V DC/DC converter | red/blue (1mm) | 6cm | NA | NA | 
+| 11      | 7,6V DC/DC converter to Dynamixel power board hub| red/blue (1mm) | 21cm | NA | NA | 
+| 12      | 12V DC/DC converter to Dynamixel power board hub| red/blue (1mm) | 28cm | NA | NA | 
+| 13      | 5V DC/DC converter to JST 2 pin plug (Fadecandy board)|  red/blue (1mm)| 18cm |JST 2 pin  | 28cm | 
+| 13      | USB HUB to USB HUB|  USB Hub cable| 7cm | USB A Right Angle (3.5cm) Deltaco USB2-102A?? | 3.5cm | 
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorsoCablesFront.jpg" alt="Front" width="600"/>
 
 <br/>
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorsoCablesBack.jpg" alt="Back" width="600"/>
 
+| Name | Manufacture | Name in instruction |
+| ------ | ------------ | ------------ |
+| Dynamixel MX-106R | Robotis | Neck tilt servo |
+| Dynamixel MX-106R | Robotis | Neck pan servo |
+| Dynamixel MX-28R | Robotis | Left eye servo |
+| Dynamixel MX-28R | Robotis | Right eye servo |
+| Dynamixel XL-320 | Robotis | Left iris servo |
+| Dynamixel XL-320 | Robotis | Right iris servo |
+| U2D2 | Robotis | 12V usb to serial |
+| U2D2 | Robotis | 7.6V usb to serial |
+| U2D2 Power hub | Robotis | 12V Power hub |
+| U2D2 Power hub | Robotis | 7.6V Power hub |
+| U2D2 Power hub | Robotis | 7.6V Power hub |
+| USB Hub | icebox | Front usb hub |
+| USB Hub | icebox | Back usb hub |
+| DC-DC Power Converter 25W | DFRobot | 7.6V converter |
+| DC-DC Power Converter 25W | DFRobot | 5V converter |
+| Fadecandy board | Adafruit | Fadecandy board |
+| Raspberry PI Zero | Raspberry | Left eye Raspberry PI Zero|
+| Raspberry PI Zero | Raspberry | Reft eye Raspberry PI Zero|
+| Zero spy camera for Raspberry Pi Zero | Adafruit | Left camera |
+| Zero spy camera for Raspberry Pi Zero | Adafruit | Right camera |
+| SD card | NA | Left eye SD card |
+| SD card | NA | Right eye SD card |
+
+Plastic parts:
