@@ -1,74 +1,104 @@
-1. Add the threaded insert on the XXX part. Picture and size. 18x M4 10x M5
+1. Add the threaded insert on the XXX part. Picture and size. 18x M4 10x M5**
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/2.jpg" alt="Front" width="600"/>
-2. Fill part XXX with something heavy. Then add part XXX with part XXX.
+
+2. Fill part XXX with something heavy. Then add part XXX with part XXX.**
 6 M4x10 Bolts
 3A. Attach the keystone frame. 6 M3x6 
 3B. Attach cable ties and part XX and XX 3 st M3x6
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/3.jpg" alt="Front" width="600"/>
+
 4. Mount 12V Dynamixel Board on part XX and part x.. 4 st M3x8. Add cables between U2D2 and Dynamixel power board and and cable to the first servo.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/4.jpg" alt="Front" width="600"/>
+
 5. Mount 7.6V Dynamixel board. 4 st M3x8. Add cable between U2D2 and Dynamixel power board. Attach the mounted boards to part XXX. 2st M3x8
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/5.jpg" alt="Front" width="600"/>
+
 6. Add Power regulator 4st M3x8. Tune the regulator to 7.6V. Add the second power regulator and set it to 5V 4st M3x8. Attach the power boards to part XXX. 2 st M3x8.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/6.jpg" alt="Front" width="600"/>
 
 7. Solder cables to power connector. Mount it and connect the cables to the 7.6V Power DC/DC board. Connect cables between powerboards. Connect the 7.6V to Dynamixel 7.6V board. Connect 12V to Dynamixel 12V board.  
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/8.jpg" alt="Front" width="600"/>
 
 8. Mount HKXXX to Servo 1. 8st M2.5x4. Mount the HKXX to the second MX-106. 10 M2.5x4. And add the servos to Part XXX 8 st M2.5X8.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/8.jpg" alt="Front" width="600"/>
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/9.jpg" alt="Front" width="600"/>
 
 9. Mount Servo 1 to Part XX. 8st m2.5x12
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/10.jpg" alt="Front" width="600"/>
 
 10. Shorten USB Hub cable and attach it to Keystone Usb connector.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/11.jpg" alt="Front" width="600"/>
 
 11. Shorten and attach angle USB cable to USB Hub 1.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/12.jpg" alt="Front" width="600"/>
 
 12. Add insert and mount vertical head. 2st M4x8.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/13.jpg" alt="Front" width="600"/>
 
 13. Build fade candy board. Add an inser and mount Fadecandy board with part XXX. 1st MXXXXX?
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/14.jpg" alt="Front" width="600"/>
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/15.jpg" alt="Front" width="600"/>
 
 14. Build Eyes.
 14A. Solder cables on fade candy led ring. Hot glue the cables for stability. Mount fade candy led ring to part XXX.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/16.jpg" alt="Front" width="600"/>
 
 14B. Hot glow the spy camera on part XXX. Make sure the camera is rotated as in the picture. Connect the spy camera to the raspberry pi 
 zero. Mount the raspberry pi zero using a M3x6.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/17.jpg" alt="Front" width="600"/>
 
 14C. Build the iris mechanics. Connect all the blade to part XXX. Put the part XX and the blade into part XXX. Then attach part XXX and use a M3x4 to keep the parts together.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/18.jpg" alt="Front" width="600"/>
 
 14D. Mount part XXX to Servo MX28
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/19.jpg" alt="Front" width="600"/>
 
 14E. Add the iris mechanics to part XXXX.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/20.jpg" alt="Front" width="600"/>
 
 14F. Insert the part XX into part XXX. 
 
 14G. Add part xxx and the servo motor. And servo cable.
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/21.jpg" alt="Front" width="600"/>
 
 14H. Add backplate 2 M2x8 4 M2x10
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/22.jpg" alt="Front" width="600"/>
+
 15. Mount the eye on partX. 4st M2.5x8
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/23.jpg" alt="Front" width="600"/>
 
 16. Build right eye and mount partX. 4st M2.5x8. Connect servo with cable X
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/24.jpg" alt="Front" width="600"/>
 
 17. Create mouth using part X and LED strip. Hot glue. 
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/25.jpg" alt="Front" width="600"/>
 
 18. mount on part X
+
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/26.jpg" alt="Front" width="600"/>
 
 19. Shorten speaker cable and add angle usb connector. Inserts! Mount speaker mount and attach the speaker. Connect the USB to the USB Front hub.
