@@ -79,8 +79,8 @@
 | U2D2 Power hub | Robotis | 7.6V Power hub |
 | USB Hub | icebox | Front usb hub |
 | USB Hub | icebox | Back usb hub |
-| DC-DC Power Converter 25W | DFRobot | 7.6V converter |
-| DC-DC Power Converter 25W | DFRobot | 5V converter |
+| DC-DC Power Converter 25W | DFRobot | DC/DC converter 7.6V |
+| DC-DC Power Converter 25W | DFRobot | DC/DC converter 5V |
 | Fadecandy board | Adafruit | Fadecandy board |
 | Raspberry PI Zero | Raspberry | Left eye Raspberry PI Zero|
 | Raspberry PI Zero | Raspberry | Reft eye Raspberry PI Zero|
