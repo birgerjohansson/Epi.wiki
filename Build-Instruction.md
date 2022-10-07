@@ -34,7 +34,7 @@
 23. USB to camera left
 24. Camera right
 25. Connect Dynamixel board to MX 106 1. TO mx196 2 to MX28 mx 28
-
+26. Connect fade candy board to all LED. 1. 
 
 Cables
 20. 
