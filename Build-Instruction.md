@@ -26,7 +26,9 @@
 16. Build right eye and mount partX. 4st M2.5x8. Connect servo with cable X
 17. Create month using part X and LED strip. Hot glue. 
 18. mount on part X
-19. Shorten speaker cable and add angle usb connector. Mount speaker mount and attach the speaker.
+
+
+##. Shorten speaker cable and add angle usb connector. Mount speaker mount and attach the speaker.
 
 
 
