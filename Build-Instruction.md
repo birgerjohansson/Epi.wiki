@@ -38,14 +38,15 @@
 27. Put möbeltass under the robot.
 28. Mount part XXX and part XX using m4?
 29. Mount head 
-30 mount the ears
-
-
+30. Mount the ears
 
 
 
 
  
+# Software etc.
+Upgrade MX-106 servos to 2.0
+Upgrade MX-28 servos to 2.0
 
 
 
