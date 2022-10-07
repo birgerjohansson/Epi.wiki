@@ -21,8 +21,16 @@
 14E. Add the iris mechanics to part XXXX.
 14F. Insert the part XX into part XXX. 
 14G. Add part xxx and the servo motor. And servo cable.
-14H. Add backplate 2 M2.5x8 4 M2.5x10
-15. Mount the eye on partX. 4st M2.5x6
+14H. Add backplate 2 M2x8 4 M2x10
+15. Mount the eye on partX. 4st M2.5x8
+16. Build right eye and mount partX. 4st M2.5x8. Connect servo with cable X
+17. Create month using part X and LED strip. Hot glue. 
+18. mount on part X
+19. Shorten speaker cable and add angle usb connector. Mount speaker mount and attach the speaker.
+
+
+
+
 
 
 
@@ -34,7 +42,7 @@
 
 
 # Epi Torso Build Instructions (Work in progress)
-
+ 
 # Hardware:
 
 * 2x Robotis Dynamixel MX-106 
