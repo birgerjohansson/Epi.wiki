@@ -1,3 +1,5 @@
+Self signed FTDI driver is used with latency set to 1ms.
+
 The kext driver from FTDI allow change of latency
 
 The beta driver works if it resigned. Tested and using with the robots.
