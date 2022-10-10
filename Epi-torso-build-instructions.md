@@ -20,7 +20,7 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/6.jpg" alt="Front" width="600"/>
 
-7. Solder cables to power connector. Mount it and connect the cables to the 7.6V Power DC/DC board. Connect cables between powerboards. Connect the 7.6V to Dynamixel 7.6V board. Connect 12V to Dynamixel 12V board.  
+7. Solder cables to the power connector. Mount it and connect the cables to the 7.6V power regulator. Connect cables between power regulators. Connect the 7.6V to Dynamixel 7.6V board. Connect 12V to Dynamixel 12V board.  
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/8.jpg" alt="Front" width="600"/>
 
