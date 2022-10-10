@@ -24,13 +24,13 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/8.jpg" alt="Front" width="600"/>
 
-8. Mount the FR08-H101K set to the first MX-106 (8xM2.5x4mm). Mount the FR08-H101K to the second MX-106 (10xM2.5x4mm). Add the servos to horizontal head frame (8xM2.5X8mm).
+8. Mount the FR08-H101K set to the neck tilt servo (8xM2.5x4mm). Mount the FR08-H101K to the neck pan servo (10xM2.5x4mm). Add the servos to horizontal head frame (8xM2.5X8mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/8.jpg" alt="Front" width="600"/>
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/9.jpg" alt="Front" width="600"/>
 
-9. Mount first neck servo onto bottom part (8xM2.5x12).
+9. Mount the neck tilt servo onto bottom part (8xM2.5x12).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/10.jpg" alt="Front" width="600"/>
 
