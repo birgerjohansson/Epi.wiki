@@ -174,6 +174,7 @@
 | SD card | NA | Left eye SD card |
 | SD card | NA | Right eye SD card |
 
+
 Plastic parts:
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorsoPlasticParts.jpg" alt="Front" width="600"/>
