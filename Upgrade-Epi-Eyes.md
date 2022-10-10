@@ -1,4 +1,4 @@
-Using OSX
+Using MacOS
 
 1. Plug in eye and ssh onto it.
 1. nano  /etc/dhcpcd.conf
