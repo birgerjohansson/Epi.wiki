@@ -1,4 +1,14 @@
-Self signed FTDI driver is used with latency set to 1ms.
+_**Self signed FTDI driver is used with latency set to 1ms.**_
+
+
+
+
+***
+
+_Kext driver from FTDI works (if you running old macOS)_   
+_Dext driver does not allow change of latency parameter._
+
+
 
 The kext driver from FTDI allow change of latency
 
