@@ -175,4 +175,7 @@
 | SD card | NA | Right eye SD card |
 
 Plastic parts:
-<img src="https://github.com/birgerjohansson/Epi/raw/master/Drawings/EpiTorsoPlasticParts.jpg" alt="Front" width="600"/>
+
+<img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorsoPlasticParts.jpg" alt="Front" width="600"/>
+
+<img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiEyePlasticParts.jpg" alt="Front" width="600"/>
