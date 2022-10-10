@@ -1,4 +1,3 @@
-Welcome to the Epi wiki!
 
 Here you can find instructions how to [run](https://github.com/birgerjohansson/Epi/wiki/wizard-of-oz)    and [build your own Epi robot.](https://github.com/birgerjohansson/Epi/wiki/Epi-torso-build-instructions)   
 
