@@ -1,18 +1,15 @@
 
-_Kext driver from FTDI works (if you running old macOS)_   
-_Dext driver does not allow change of latency parameter._
+_The kext driver from FTDI allow change of latency_
+
+_The beta driver works if it resigned. Tested and using with the robots._
 
 _**Self signed FTDI driver is used with latency set to 1ms.**_
 
-
-***
-
-The kext driver from FTDI allow change of latency
-
-The beta driver works if it resigned. Tested and using with the robots.
+<br/>
 
 Maybe there is a work around without resigning.
 https://openbci.com/forum/index.php?p=/discussion/3108/ftdi-fix-for-macbook-m1
+<br/> <br/><br/>
 
 
 
