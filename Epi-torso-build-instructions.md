@@ -12,11 +12,11 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/4.jpg" alt="Front" width="600"/>
 
-5. Mount the 7.6V Dynamixel board (4xM3x8mm). Add cable between U2D2 and Dynamixel power board. Attach the mounted boards to part Bottom ( 2xM3x8mm)
+5. Mount the 7.6V Dynamixel board (4xM3x8mm). Add cable between U2D2 and Dynamixel power board. Attach the mounted boards to part Bottom (2xM3x8mm)
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/5.jpg" alt="Front" width="600"/>
 
-6. Add Power regulator 4st M3x8. Tune the regulator to 7.6V. Add the second power regulator and set it to 5V 4st M3x8. Attach the power boards to part XXX. 2 st M3x8.
+6. Add the power regulator (4xM3x8mm). Tune the regulator to 7.6V. Add the second power regulator and set it to 5V (4xM3x8mm). Attach the power boards to Bottom part (2xM3x8mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/6.jpg" alt="Front" width="600"/>
 
