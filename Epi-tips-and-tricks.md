@@ -1,6 +1,6 @@
 Checklist for troubleshooting: 
 
-1. If Ikaros outputs a lot of lagging. Disconnect the robot and reboot the computer. Make sure the low latency is set for the FTDI driver.
+1. If Ikaros outputs a lot of lagging. Disconnect the robot and reboot the computer. Make sure the [low latency](https://github.com/birgerjohansson/Epi/wiki/Set-low-latency-serial-communication) is set for the FTDI driver.
 2. If Ikaros can not connect to cameras manke sure the IP is set for the network device for each camera.
 3. If Ikaros can not connect or outputs lagging. Check cables. 
 4. If Ikaros can not power up servo make sure the power is connected and the right USB connector (left) is used.
