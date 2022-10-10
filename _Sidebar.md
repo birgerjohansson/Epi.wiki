@@ -9,5 +9,6 @@
 [3D-models](https://github.com/birgerjohansson/Epi)   
 [Setup](https://github.com/birgerjohansson/Epi/wiki/Epi-setup)  
 [Epi vision system](https://github.com/birgerjohansson/Epi/wiki/Epi-vision-system)   
+[Upgrade Epi Eyes](https://github.com/birgerjohansson/Epi/wiki/Upgrade-Epi-Eyes)   
 [Set low latency serial communication](https://github.com/birgerjohansson/Epi/wiki/Set-low-latency-serial-communication)   
 
