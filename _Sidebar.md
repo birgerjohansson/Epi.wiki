@@ -14,7 +14,6 @@
 
 ## Building
 [Build instructions](https://github.com/birgerjohansson/Epi/wiki/Epi-torso-build-instructions)  
-[Cables](https://github.com/birgerjohansson/Epi/wiki/Cables-EpiHead)  
 [Epi vision system](https://github.com/birgerjohansson/Epi/wiki/Epi-vision-system)  
 [Set low latency serial communication](https://github.com/birgerjohansson/Epi/wiki/Set-low-latency-serial-communication)
 
