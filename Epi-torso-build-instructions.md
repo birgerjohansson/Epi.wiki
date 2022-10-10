@@ -164,4 +164,4 @@ zero. Mount the raspberry pi zero using a M3x6.
 | SD card | NA | Right eye SD card |
 
 Plastic parts:
-<img src="https://github.com/birgerjohansson/Epi/raw/master/Drawings/EpiTorso Drawing.pdf" alt="Front" width="600"/>
+<img src="https://github.com/birgerjohansson/Epi/raw/master/Drawings/EpiTorsoDrawing.pdf" alt="Front" width="600"/>
