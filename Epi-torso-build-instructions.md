@@ -1,4 +1,4 @@
-1. Add 18xM4 10xM5 threaded insert into the Bottom part.
+1. Add 18xM4 and 10xM5 threaded insert into the Bottom part.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/2.jpg" alt="Front" width="600"/>
 
@@ -8,11 +8,11 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/3.jpg" alt="Front" width="600"/>
 
-4. Mount the 12V Dynamixel Board on part Dynamixel mount part (4xM3x8mm). Add cables between the U2D2 device and Dynamixel power board and add dyanmixel cable to the first neck servo.
+4. Mount the 12V Dynamixel board on part Dynamixel mount part (4xM3x8mm). Add cables between the U2D2 device and Dynamixel power board and add dyanmixel cable to the first neck servo.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/4.jpg" alt="Front" width="600"/>
 
-5. Mount 7.6V Dynamixel board. 4 st M3x8. Add cable between U2D2 and Dynamixel power board. Attach the mounted boards to part XXX. 2st M3x8
+5. Mount the 7.6V Dynamixel board (4xM3x8mm). Add cable between U2D2 and Dynamixel power board. Attach the mounted boards to part Bottom ( 2xM3x8mm)
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/5.jpg" alt="Front" width="600"/>
 
