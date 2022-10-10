@@ -1,11 +1,10 @@
-1. Add the threaded insert on the XXX part. Picture and size. 18x M4 10x M5**
+1. Add 18xM4 10xM5 threaded insert into the Bottom part.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/2.jpg" alt="Front" width="600"/>
 
-2. Fill part XXX with something heavy. Then add part XXX with part XXX.**
-6 M4x10 Bolts
-3A. Attach the keystone frame. 6 M3x6 
-3B. Attach cable ties and part XX and XX 3 st M3x6
+2. Fill part Weight plate with something heavy. Attach Weight plate with Bottom part with 6xM4x10mm Torx bolts.
+
+3. Attach the keystone frames using 6xM3x6mm Torx bolt. Attach cable ties and part Cable from front and Cable front back using 3xM3x6mm torx bolts.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/3.jpg" alt="Front" width="600"/>
 
