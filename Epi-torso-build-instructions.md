@@ -2,13 +2,13 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/2.jpg" alt="Front" width="600"/>
 
-2. Fill part Weight plate with something heavy. Attach Weight plate with Bottom part with 6xM4x10mm Torx bolts.
+2. Fill part Weight plate with something heavy. Attach Weight plate with Bottom part (6xM4x10mm torx bolts).
 
-3. Attach the keystone frames using 6xM3x6mm Torx bolt. Attach cable ties and part Cable from front and Cable front back using 3xM3x6mm torx bolts.
+3. Attach the keystone frames (6xM3x6mm torx bolt). Attach cable ties and part Cable from front and Cable front back (3xM3x6mm torx bolts).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/3.jpg" alt="Front" width="600"/>
 
-4. Mount 12V Dynamixel Board on part XX and part x.. 4 st M3x8. Add cables between U2D2 and Dynamixel power board and and cable to the first servo.
+4. Mount the 12V Dynamixel Board on part Dynamixel mount part (4xM3x8mm). Add cables between the U2D2 device and Dynamixel power board. Add dynmixel cable to the first neck servo.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/4.jpg" alt="Front" width="600"/>
 
