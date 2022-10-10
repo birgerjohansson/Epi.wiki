@@ -53,66 +53,77 @@
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/15.jpg" alt="Front" width="600"/>
 
 14. Build eyes.
-14A. Solder cables on fade candy led ring. Hot glue the cables for stability. Mount fade candy led ring to part XXX.
+14A. Solder cables on fade candy led ring. Hot glue the cables for stability. Mount fade candy led ring to inner body part.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/16.jpg" alt="Front" width="600"/>
 
-14B. Hot glow the spy camera on part XXX. Make sure the camera is rotated as in the picture. Connect the spy camera to the raspberry pi 
-zero. Mount the raspberry pi zero using a M3x6.
+14B. Hot glow the camera to the inner body part. Make sure the camera is rotated as in the picture. Connect the spy camera to the Raspberry PI Zero. Mount the Raspberry PI Zero (M3x6).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/17.jpg" alt="Front" width="600"/>
 
-14C. Build the iris mechanics. Connect all the blade to part XXX. Put the part XX and the blade into part XXX. Then attach part XXX and use a M3x4 to keep the parts together.
+14C. Build the iris mechanics. Connect all the iris blade to the iris gear. Put the iris gear and the blades into iris front part. Then attach LED diffuser part to keep the parts together (M3x4).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/18.jpg" alt="Front" width="600"/>
 
-14D. Mount part XXX to Servo MX28
+14D. Mount inner body part to the left eye servo.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/19.jpg" alt="Front" width="600"/>
 
-14E. Add the iris mechanics to part XXXX.
+14E. Add the iris mechanics into outer body part.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/20.jpg" alt="Front" width="600"/>
 
-14F. Insert the part XX into part XXX. 
+14F. Insert the inner body part into part outer body part. 
 
-14G. Add part xxx and the servo motor. And servo cable.
+14G. Add part servo gear part and the iris servo and add servo cable.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/21.jpg" alt="Front" width="600"/>
 
-14H. Add backplate 2 M2x8 4 M2x10
+14H. Add backplate (2xM2x8mm and 4xM2x10mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/22.jpg" alt="Front" width="600"/>
 
-15. Mount the eye on partX. 4st M2.5x8
+15. Mount the eye on head frame horizontal (4xM2.5x8mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/23.jpg" alt="Front" width="600"/>
 
-16. Build right eye and mount partX. 4st M2.5x8. Connect servo with cable X
+16. Build right eye and mount head frame horizontal (4xM2.5x8mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/24.jpg" alt="Front" width="600"/>
 
-17. Create mouth using part X and LED strip. Hot glue. 
+17. Create mouth using mouth part and LED strips and hot glue.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/25.jpg" alt="Front" width="600"/>
 
-18. mount on part X
+18. Mount on head frame horizontal
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/26.jpg" alt="Front" width="600"/>
 
-19. Shorten speaker cable and add angle usb connector. Inserts! Mount speaker mount and attach the speaker. Connect the USB to the USB Front hub.
-20. Add cable between pupil motor 1 and 2
-21. Cable Dynamixel board to XL320.
-22. Cable 5v to fade candy
-23. USB cable to fade candy 
-23. USB to camera left
-24. Camera right
-25. Connect Dynamixel board to MX 106 1. TO mx196 2 to MX28 mx 28
-26. Connect fade candy board to all LED. 1. 
-27. Put möbeltass under the robot.
-28. Mount part XXX and part XX using m4?
-29. Mount head 
-30. Mount the ears
+19. Shorten speaker cable and add angle usb connector. Add insert into speaker mount part and mount speaker mount. Attach the speaker. Connect the speaker USB to the USB front hub.
+
+20. Connect cable between iris servo 1 and 2.
+
+21. Connect cable from Dynamixel board to XL320.
+
+22. Connect the power cable (5v) to fadecandy board.
+
+23. Connect the USB cable to fade candy.
+
+23. Connect USB to left Raspberry PI Zero.
+
+23. Connect the keystone USB connector to the right Raspberry PI Zero.
+
+25. Connect the Dynamixel board to neck tilt servo. Connect the neck tilt servo to the neck pan servo. Connect the neck pan servo to the left eye servo. Connect the left eye servo to the right eye servo.
+
+26. Connect the fadecandy board to all LEDs (1: Left eye, 2: Right eye, 3: Mouth 1, 4: Mouth).
+
+27. Put furniture pads under the robot.
+
+28. Mount botton cover part and part botton cover (4xM??).
+
+29. Mount head front and head back. 
+
+30. Mount the ear cover and ear ring.
 
 ## Cables
 | Number | Description | Connector 1 | Length | Connector 2 | Length |
