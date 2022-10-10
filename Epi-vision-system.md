@@ -1,8 +1,6 @@
-Create image for raspberry zero.
+# Create image for raspberry zero
 
-Done in OSX.
-
-1. Download and flash a SD Card with raspbian lite.
+1. Download and flash a SD Card with raspbian lite.   
 http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2019-04-09/2019-04-08-raspbian-stretch-lite.zip
 2. Enable SSH server
 ```
