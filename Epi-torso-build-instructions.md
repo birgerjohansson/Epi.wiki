@@ -8,7 +8,7 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/3.jpg" alt="Front" width="600"/>
 
-4. Mount the 12V Dynamixel Board on part Dynamixel mount part (4xM3x8mm). Add cables between the U2D2 device and Dynamixel power board. Add dynmixel cable to the first neck servo.
+4. Mount the 12V Dynamixel Board on part Dynamixel mount part (4xM3x8mm). Add cables between the U2D2 device and Dynamixel power board and add dyanmixel cable to the first neck servo.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/4.jpg" alt="Front" width="600"/>
 
