@@ -24,17 +24,17 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/8.jpg" alt="Front" width="600"/>
 
-8. Mount HKXXX to Servo 1. 8st M2.5x4. Mount the HKXX to the second MX-106. 10 M2.5x4. And add the servos to Part XXX 8 st M2.5X8.
+8. Mount the FR08-H101K set to the first MX-106 (8xM2.5x4mm). Mount the FR08-H101K to the second MX-106 (10xM2.5x4mm). Add the servos to horizontal head frame (8xM2.5X8mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/8.jpg" alt="Front" width="600"/>
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/9.jpg" alt="Front" width="600"/>
 
-9. Mount Servo 1 to Part XX. 8st m2.5x12
+9. Mount first neck servo onto bottom part (8xM2.5x12).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/10.jpg" alt="Front" width="600"/>
 
-10. Shorten USB Hub cable and attach it to Keystone Usb connector.
+10. Shorten the USB Hub cable and attach it to Keystone USB connector.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/11.jpg" alt="Front" width="600"/>
 
@@ -42,17 +42,17 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/12.jpg" alt="Front" width="600"/>
 
-12. Add insert and mount vertical head. 2st M4x8.
+12. Add insert and mount vertical head frame (2xM4x8mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/13.jpg" alt="Front" width="600"/>
 
-13. Build fade candy board. Add an inser and mount Fadecandy board with part XXX. 1st MXXXXX?
+13. Build fade candy board. Add an inser and mount Fadecandy board with part fade candy holder part (1xMXXXXX?).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/14.jpg" alt="Front" width="600"/>
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/15.jpg" alt="Front" width="600"/>
 
-14. Build Eyes.
+14. Build eyes.
 14A. Solder cables on fade candy led ring. Hot glue the cables for stability. Mount fade candy led ring to part XXX.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/16.jpg" alt="Front" width="600"/>
