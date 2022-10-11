@@ -133,7 +133,6 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/28.jpg" alt="Front" width="600"/>
 
-GREAT JOB!
 
 ### List of electronics, servo etc.
 | Name | Manufacture | Name in instruction |
@@ -171,14 +170,14 @@ GREAT JOB!
 | NeoPixel Stick - 8 x 5050 RGB LED | Adafruit | Mouth eye LED stick |
 | Conductor connector 221-415 | Wago | Conductor connector |
 
-## Cables
+## List of cables
 | Number | Description | Connector 1 | Length | Connector 2 | Length |
 | ------ | ---- | ----------- | ------ | ----------- | ------ |
-| 1      | USB connector to left eye (Raspberry PI zero)| Keystone USB connector | NA | Micro USB Right Angle Startech USBAUB1MRA | 37cm | 
-| 2      | USB Hub to right eye (Raspberry PI zero) | USB A: Right Angle Deltaco USB2-102A | 10cm | Micro USB Right Angle Startech USBAUB1MRA | 33cm | 
+| 1      | USB connector to left eye (Raspberry PI Zero)| Keystone USB connector | NA | Micro USB Right Angle Startech USBAUB1MRA | 37cm | 
+| 2      | USB Hub to right eye (Raspberry PI Zero) | USB A: Right Angle Deltaco USB2-102A | 10cm | Micro USB Right Angle Startech USBAUB1MRA | 33cm | 
 | 3      | USB Hub to Dynamixel power board hub 12V | USB A: Right Angle Deltaco USB2-102A | 10cm | Micro USB Right Angle Startech USBAUB1MRA | 9.5cm | 
 | 4      | USB Hub to Dynamixel power board hub 7.6V | USB A: Right Angle Deltaco USB2-102A | 10cm | Micro USB Right Angle Startech USBAUB1MRA | 7.5cm | 
-| 5      | USB Hub to Fadecandy board | USB A: Right Angle Deltaco USB2-102A | 15cm | Mini USB Left Angle (32cm) Startech UUSB2HABM3LA | 32cm | 
+| 5      | USB Hub to FadeCandy board | USB A: Right Angle Deltaco USB2-102A | 15cm | Mini USB Left Angle (32cm) Startech UUSB2HABM3LA | 32cm | 
 | 6      | USB Hub to speaker | NA | 25cm | USB A: Right Angle Deltaco USB2-102A | 15cm | 
 | 7A      | Dynamixel Power board hub to XL320 7.6V (left eye) | JST EHR-03 | 9.5 | JST 3 pin SM Plug | 17cm | 
 | 7B      | Dynamixel Power board hub to XL320 7.6V (left eye) | JST 3 pin SM Plug | 18 | JST MOLEX 51065-0300 | 8cm | 
@@ -188,7 +187,12 @@ GREAT JOB!
 | 11      | 7,6V DC/DC converter to Dynamixel power board hub| red/blue (1mm) | 21cm | NA | NA | 
 | 12      | 12V DC/DC converter to Dynamixel power board hub| red/blue (1mm) | 28cm | NA | NA | 
 | 13      | 5V DC/DC converter to JST 2 pin plug (Fadecandy board)|  red/blue (1mm)| 18cm |JST 2 pin  | 28cm | 
-| 13      | USB HUB to USB HUB|  USB Hub cable| 7cm | USB A Right Angle (3.5cm) Deltaco USB2-102A?? | 3.5cm | 
+| 14      | USB HUB to USB HUB| USB Hub cable| 7cm | USB A Right Angle (3.5cm) Deltaco USB2-102A | 3.5cm | 
+| 15      | 12V Dynamixel board to neck tilt servo | Dynamixel cable | 20cm | NA | NA | 
+| 16      | Neck tilt servo to neck pan servo | Dynamixel cable | 20cm | NA | NA | 
+| 17      | Neck pan servo to left eye servo | Dynamixel cable | 20cm | NA | NA | 
+| 18      | Left eye servo to right eye servo | Dynamixel cable | 5cm | NA | NA | 
+| 19      | Left iris servo to right iris servo | Dynamixel cable | 5cm | NA | NA | 
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorsoCablesFront.jpg" alt="Front" width="600"/>
 
