@@ -171,7 +171,6 @@ GREAT JOB!
 | NeoPixel Stick - 8 x 5050 RGB LED | Adafruit | Mouth eye LED stick |
 | Conductor connector 221-415 | Wago | Conductor connector |
 
-WAGO 221-415 Lever-Nuts 5 Conductor Compact Connectors 10 PK
 ## Cables
 | Number | Description | Connector 1 | Length | Connector 2 | Length |
 | ------ | ---- | ----------- | ------ | ----------- | ------ |
