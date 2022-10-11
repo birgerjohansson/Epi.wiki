@@ -165,11 +165,13 @@ GREAT JOB!
 | Keystone power connector | NA | Power connector |
 | Keystone USB connector | NA | Left USB connector |
 | Keystone USB connector | NA | Right USB connector |
-| NeoPixel Ring - 12 x 5050 RGB LED | Adafuit | Left eye LED ring |
-| NeoPixel Ring - 12 x 5050 RGB LED | Adafuit | Right eye LED ring |
-| NeoPixel Stick - 8 x 5050 RGB LED | Adafuit | Mouth eye LED stick |
-| NeoPixel Stick - 8 x 5050 RGB LED | Adafuit | Mouth eye LED stick |
+| NeoPixel Ring - 12 x 5050 RGB LED | Adafruit | Left eye LED ring |
+| NeoPixel Ring - 12 x 5050 RGB LED | Adafruit | Right eye LED ring |
+| NeoPixel Stick - 8 x 5050 RGB LED | Adafruit | Mouth eye LED stick |
+| NeoPixel Stick - 8 x 5050 RGB LED | Adafruit | Mouth eye LED stick |
+| Conductor connector 221-415 | Wago | Conductor connector |
 
+WAGO 221-415 Lever-Nuts 5 Conductor Compact Connectors 10 PK
 ## Cables
 | Number | Description | Connector 1 | Length | Connector 2 | Length |
 | ------ | ---- | ----------- | ------ | ----------- | ------ |
