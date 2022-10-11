@@ -6,9 +6,9 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/2.jpg" alt="Front" width="600"/>
 
-2. Fill part Weight plate with something heavy. Attach Weight plate with Bottom part (6xM4x10mm torx bolts).
+2. Fill part Weight plate with something heavy. Attach Weight plate with Bottom part (6xM4x10mm).
 
-3. Attach the keystone frames (6xM3x6mm torx bolt). Attach cable ties and part Cable from front and Cable front back (3xM3x6mm torx bolts).
+3. Attach the keystone frames (6xM3x6mm). Attach cable ties and part Cable from front and Cable front back (3xM3x6mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/3.jpg" alt="Front" width="600"/>
 
