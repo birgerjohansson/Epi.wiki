@@ -9,7 +9,7 @@ Use the standard 12V power supply.
 * (Optional)
 Connect a cable from the computer to the other USB connector of the robot. This give you access to the right eye camera.
 
-![Epi connections](https://github.com/birgerjohansson/Epi/blob/master/Images/EpiTorso_connectors.png?raw=true)
+![Epi connections](https://github.com/birgerjohansson/Epi/blob/master/Images/EpiTorso/EpiTorso_connectors.png?raw=true)
 
 
 # Start the experiment
