@@ -158,11 +158,11 @@ GREAT JOB!
 | Raspberry PI Zero | Raspberry | Reft eye Raspberry PI Zero|
 | Zero spy camera for Raspberry Pi Zero | Adafruit | Left camera |
 | Zero spy camera for Raspberry Pi Zero | Adafruit | Right camera |
-| SD card | NA | Left eye SD card |
-| SD card | NA | Right eye SD card |
-| Keystone frame | NA | Power connector frame |
-| Keystone frame | NA | Left USB connector frame |
-| Keystone frame | NA | Right USB connector frame |
+| 32GB SD card | San disk | Left eye SD card |
+| 32GB SD card | San disk | Right eye SD card |
+| Keystone frame | DELOCK | Power connector frame |
+| Keystone frame | DELOCK | Left USB connector frame |
+| Keystone frame | DELOCK | Right USB connector frame |
 | Keystone power connector | NA | Power connector |
 | Keystone USB connector | NA | Left USB connector |
 | Keystone USB connector | NA | Right USB connector |
