@@ -101,6 +101,8 @@
 
 19. Shorten speaker cable and add angle usb connector. Add insert into speaker mount part and mount speaker mount. Attach the speaker. Connect the speaker USB to the USB front hub.
 
+<img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/27.jpg" alt="Front" width="600"/>
+
 20. Connect cable between iris servo 1 and 2.
 
 21. Connect cable from Dynamixel board to XL320.
