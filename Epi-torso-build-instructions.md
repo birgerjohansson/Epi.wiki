@@ -148,9 +148,8 @@ GREAT JOB!
 | U2D2 | Robotis | 7.6V usb to serial |
 | U2D2 Power hub | Robotis | 12V Power hub |
 | U2D2 Power hub | Robotis | 7.6V Power hub |
-| U2D2 Power hub | Robotis | 7.6V Power hub |
-| USB Hub | icebox | Front usb hub |
-| USB Hub | icebox | Back usb hub |
+| USB Hub IB-HUB1419-U3 | Icy box | Front usb hub |
+| USB Hub IB-HUB1419-U3 | Icy box | Back usb hub |
 | DC-DC Power Converter 25W | DFRobot | DC/DC converter 7.6V |
 | DC-DC Power Converter 25W | DFRobot | DC/DC converter 5V |
 | Fadecandy board | Adafruit | Fadecandy board |
