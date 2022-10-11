@@ -165,6 +165,10 @@ GREAT JOB!
 | Keystone power connector | NA | Power connector |
 | Keystone USB connector | NA | Left USB connector |
 | Keystone USB connector | NA | Right USB connector |
+| NeoPixel Ring - 12 x 5050 RGB LED | Adafuit | Left eye LED ring |
+| NeoPixel Ring - 12 x 5050 RGB LED | Adafuit | Right eye LED ring |
+| NeoPixel Stick - 8 x 5050 RGB LED | Adafuit | Mouth eye LED stick |
+| NeoPixel Stick - 8 x 5050 RGB LED | Adafuit | Mouth eye LED stick |
 
 ## Cables
 | Number | Description | Connector 1 | Length | Connector 2 | Length |
