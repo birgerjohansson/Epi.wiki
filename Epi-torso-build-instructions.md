@@ -127,6 +127,10 @@
 
 30. Mount the ear cover and ear ring.
 
+<img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/28.jpg" alt="Front" width="600"/>
+
+GREAT JOB!
+
 ## Cables
 | Number | Description | Connector 1 | Length | Connector 2 | Length |
 | ------ | ---- | ----------- | ------ | ----------- | ------ |
