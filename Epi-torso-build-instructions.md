@@ -50,7 +50,7 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/13.jpg" alt="Front" width="600"/>
 
-13. Build fade candy board. Add an inser and mount Fadecandy board with part fade candy holder part (M3x6mm).
+13. Build FadeCandy board. Add an inser and mount FadeCandy board with part FadeCandy holder part (M3x6mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/14.jpg" alt="Front" width="600"/>   
 
@@ -111,7 +111,7 @@
 
 29. Connect cable from Dynamixel board to XL320.
 
-30. Connect the power cable (5v) to fadecandy board.
+30. Connect the power cable (5v) to FadeCandy board.
 
 31. Connect the USB cable to fade candy.
 
@@ -121,11 +121,11 @@
 
 34. Connect the Dynamixel board to neck tilt servo. Connect the neck tilt servo to the neck pan servo. Connect the neck pan servo to the left eye servo. Connect the left eye servo to the right eye servo.
 
-35. Connect the fadecandy board to all LEDs (1: Left eye, 2: Right eye, 3: Mouth 1, 4: Mouth).
+35. Connect the FadeCandy board to all LEDs (1: Left eye, 2: Right eye, 3: Mouth 1, 4: Mouth).
 
 36. Put furniture pads under the robot.
 
-37. Mount botton cover part and part botton cover (4xM??).
+37. Mount botton cover part and part botton cover (4xM4x8mm and 2xM3x6mm).
 
 38. Mount head front and head back. 
 
