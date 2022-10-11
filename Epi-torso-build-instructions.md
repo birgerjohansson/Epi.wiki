@@ -2,17 +2,17 @@
 
 <br/>
 
-1. Add 18xM4 and 10xM5 threaded insert into the Bottom part.
+1. Add 18xM4 and 10xM5 threaded insert into the _bottom part_.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/2.jpg" alt="Front" width="600"/>
 
-2. Fill Weight plate part with something heavy. Attach Weight plate with Bottom part (6xM4x10mm).
+2. Fill _weight plate_ part with something heavy. Attach _weight plate_ with _bottom_ part (6xM4x10mm).
 
-3. Attach the keystone connector frames (6xM3x6mm). Attach cable ties on part Cable plate front and Cable plate back. Mount the plates onto the Bottom part (3xM3x6mm).
+3. Attach the keystone connector frames (6xM3x6mm). Attach cable ties on the _cable plate front_ part and _cable plate back_ part. Mount the plates onto the _bottom_ part (3xM3x6mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/3.jpg" alt="Front" width="600"/>
 
-4. Mount the U2D2s onto the UD2D power boards. Mount the 12V Dynamixel board on the Dynamixel mount part (4xM3x8mm). Add cables between the 12V U2D2 and 12V Dynamixel power board. Attach the Dynamixel for the neck tilt servo.
+4. Mount the U2D2s onto the UD2D power boards. Mount the 12V Dynamixel board on the _dynamixel mount_ part (4xM3x8mm). Add cables between the 12V U2D2 and 12V Dynamixel power board. Attach the Dynamixel cable for the neck tilt servo.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/4.jpg" alt="Front" width="600"/>
 
