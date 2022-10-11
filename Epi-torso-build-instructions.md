@@ -1,3 +1,7 @@
+## Detailed instructions of building the Epi torso robot.
+
+<br/>
+
 1. Add 18xM4 and 10xM5 threaded insert into the Bottom part.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/2.jpg" alt="Front" width="600"/>
@@ -46,9 +50,9 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/13.jpg" alt="Front" width="600"/>
 
-13. Build fade candy board. Add an inser and mount Fadecandy board with part fade candy holder part (1xMXXXXX?).
+13. Build fade candy board. Add an inser and mount Fadecandy board with part fade candy holder part (M3x6mm).
 
-<img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/14.jpg" alt="Front" width="600"/>
+<img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/14.jpg" alt="Front" width="600"/>   
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/Building/EpiTorso/15.jpg" alt="Front" width="600"/>
 
@@ -131,6 +135,7 @@
 
 GREAT JOB!
 
+### List of electronics, servo etc.
 | Name | Manufacture | Name in instruction |
 | ------ | ------------ | ------------ |
 | Dynamixel MX-106R | Robotis | Neck tilt servo |
@@ -155,6 +160,12 @@ GREAT JOB!
 | Zero spy camera for Raspberry Pi Zero | Adafruit | Right camera |
 | SD card | NA | Left eye SD card |
 | SD card | NA | Right eye SD card |
+| Keystone frame | NA | Power connector frame |
+| Keystone frame | NA | Left USB connector frame |
+| Keystone frame | NA | Right USB connector frame |
+| Keystone power connector | NA | Power connector |
+| Keystone USB connector | NA | Left USB connector |
+| Keystone USB connector | NA | Right USB connector |
 
 ## Cables
 | Number | Description | Connector 1 | Length | Connector 2 | Length |
@@ -182,7 +193,7 @@ GREAT JOB!
 
 
 
-Plastic parts:
+##Plastic parts:
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorsoPlasticParts.jpg" alt="Front" width="600"/>
 
