@@ -201,7 +201,7 @@
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/EpiTorsoCablesBack.jpg" alt="Back" width="600"/>
 
 
-### Plastic parts:
+### Plastic parts
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/EpiTorsoPlasticParts.jpg" alt="Front" width="600"/>
 
