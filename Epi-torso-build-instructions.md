@@ -50,7 +50,7 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/13.jpg" alt="Front" width="600"/>
 
-13. Build FadeCandy board. Add an insert and mount FadeCandy board with FadeCandy _holder_ part (M3x6mm).
+13. Build FadeCandy board. Add an insert and mount FadeCandy board with _FadeCandy holder_ part (M3x6mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/14.jpg" alt="Front" width="600"/>   
 
