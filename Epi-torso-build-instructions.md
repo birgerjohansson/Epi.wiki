@@ -171,7 +171,7 @@
 | NeoPixel Stick - 8 x 5050 RGB LED | Adafruit | Mouth eye LED stick |
 | Conductor connector 221-415 | Wago | Conductor connector |
 
-## List of cables
+### List of cables
 | Number | Description | Connector 1 | Length | Connector 2 | Length |
 | ------ | ---- | ----------- | ------ | ----------- | ------ |
 | 1      | USB connector to left eye (Raspberry PI Zero)| Keystone USB connector | NA | Micro USB Right Angle Startech USBAUB1MRA | 37cm | 
@@ -201,7 +201,7 @@
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/EpiTorsoCablesBack.jpg" alt="Back" width="600"/>
 
 
-## Plastic parts:
+### Plastic parts:
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/EpiTorsoPlasticParts.jpg" alt="Front" width="600"/>
 
