@@ -6,6 +6,7 @@ Here you can find instructions how to [run](https://github.com/birgerjohansson/E
 
 ![Epis](https://github.com/birgerjohansson/Epi/raw/master/Images/epi_face_instagram_small.png)
 
+![Epis](https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorsos.jpg)
 
 _Home page:_   
 _[http://www.epi-robot.org](http://www.epi-robot.org)._   
