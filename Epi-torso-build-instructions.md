@@ -5,7 +5,7 @@
 1. Add 18xM4 and 10xM5 threaded insert into the _bottom part_.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/2.jpg" alt="Front" width="600"/>
-
+https://github.com/birgerjohansson/Epi/wiki
 2. Fill _weight plate_ part with something heavy. Attach _weight plate_ with _bottom_ part (6xM4x10mm).
 
 3. Attach the keystone connector frames (6xM3x6mm). Attach cable ties on the _cable plate front_ part and _cable plate back_ part. Mount the plates onto the _bottom_ part (3xM3x6mm).
@@ -179,9 +179,9 @@
 | 4      | USB Hub to Dynamixel power board hub 7.6V | USB A: Right Angle Deltaco USB2-102A | 10cm | Micro USB Right Angle Startech USBAUB1MRA | 7.5cm | 
 | 5      | USB Hub to FadeCandy board | USB A: Right Angle Deltaco USB2-102A | 15cm | Mini USB Left Angle (32cm) Startech UUSB2HABM3LA | 32cm | 
 | 6      | USB Hub to speaker | NA | 25cm | USB A: Right Angle Deltaco USB2-102A | 15cm | 
-| 7A      | Dynamixel Power board hub to XL320 7.6V (left eye) | JST EHR-03 | 9.5 | JST 3 pin SM Plug | 17cm | 
-| 7B      | Dynamixel Power board hub to XL320 7.6V (left eye) | JST 3 pin SM Plug | 18 | JST MOLEX 51065-0300 | 8cm | 
-| 8      | Dynamixel Power board hub to MX106 12V (Neck) | Dynamixel cable | XX | NA | NA | 
+| 7A      | Dynamixel Power board hub to XL320 7.6V (left eye) | JST EHR-03 | 9.5cm | JST 3 pin SM Plug | 17cm | 
+| 7B      | Dynamixel Power board hub to XL320 7.6V (left eye) | JST 3 pin SM Plug | 18cm | JST MOLEX 51065-0300 | 8cm | 
+| 8      | Dynamixel Power board hub to MX106 12V (Neck) | Dynamixel cable | 20cm | NA | NA | 
 | 9      | 12V DC power port to 7.6V DC/DC converter | red/blue (1mm) | 7cm | NA | NA | 
 | 10      | 7,6V DC/DC converter to 5V DC/DC converter | red/blue (1mm) | 6cm | NA | NA | 
 | 11      | 7,6V DC/DC converter to Dynamixel power board hub| red/blue (1mm) | 21cm | NA | NA | 
