@@ -147,6 +147,7 @@
 | U2D2 | Robotis | 7.6V U2D2 |
 | U2D2 Power hub | Robotis | 12V Power board |
 | U2D2 Power hub | Robotis | 7.6V Power board |
+| FR08-H101K | Robotis | FR08-H101K |
 | USB Hub IB-HUB1419-U3 | Icy box | Front usb hub |
 | USB Hub IB-HUB1419-U3 | Icy box | Back usb hub |
 | DC-DC Power Converter 25W | DFRobot | 7.6V DC/DC converter |
