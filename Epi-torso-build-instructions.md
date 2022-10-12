@@ -16,78 +16,78 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/4.jpg" alt="Front" width="600"/>
 
-5. Mount the 7.6V Dynamixel board (4xM3x8mm). Add cable between 7.6V U2D2 and 7.6V Dynamixel power board. Attach the mounted boards to Bottom part (2xM3x8mm)
+5. Mount the 7.6V Dynamixel board (4xM3x8mm). Add cable between 7.6V U2D2 and 7.6V Dynamixel power board. Attach the mounted boards to _bottom part_ (2xM3x8mm)
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/5.jpg" alt="Front" width="600"/>
 
-6. Add the 7.6V Power converter (4xM3x8mm). Tune the regulator to 7.6V. Add the 5V Power converter and set it to 5V (4xM3x8mm). Attach the power converter to Bottom part (2xM3x8mm).
+6. Add the 7.6V power converter (4xM3x8mm). Tune the converter to 7.6V. Add the 5V power converter and set it to 5V (4xM3x8mm). Attach the power converter to _bottom part_ (2xM3x8mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/6.jpg" alt="Front" width="600"/>
 
-7. Solder cables to the Power connector. Mount it and connect the cables to the 7.6V Power converter. Connect cables between power converters. Connect the 7.6V Power converter to 7.6V Dynamixel board. Connect 12V Power connector to 12V Dynamixel board.  
+7. Solder cables to the power connector. Mount it and connect the cables to the 7.6V power converter. Connect cables between power converters. Connect the 7.6V power converter to 7.6V Dynamixel board. Connect 12V power connector to 12V Dynamixel board.  
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/8.jpg" alt="Front" width="600"/>
 
-8. Mount the FR08-H101K set to the neck tilt servo (8xM2.5x4mm). Mount the FR08-H101K to the neck pan servo (10xM2.5x4mm). Add the servos to horizontal head frame (8xM2.5X8mm).
+8. Mount the Dynamixel FR08-H101K set to the neck tilt servo (8xM2.5x4mm). Mount the FR08-H101K to the neck pan servo (10xM2.5x4mm). Add the servos to _horizontal head frame_ (8xM2.5X8mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/8.jpg" alt="Front" width="600"/>
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/9.jpg" alt="Front" width="600"/>
 
-9. Mount the neck tilt servo onto bottom part (8xM2.5x12mm).
+9. Mount the neck tilt servo onto _bottom_ part (8xM2.5x12mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/10.jpg" alt="Front" width="600"/>
 
-10. Shorten the Front usb hub cable and attach it to the Right USB connector.
+10. Shorten the front usb hub cable and attach it to the right USB connector.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/11.jpg" alt="Front" width="600"/>
 
-11. Shorten and attach angle USB cable to Front usb hub and connect it to Back usb hub.
+11. Shorten and attach angle USB cable to front USB hub and connect it to back usb hub.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/12.jpg" alt="Front" width="600"/>
 
-12. Add insert and mount Vertical head frame (2xM4x8mm).
+12. Add insert and mount _vertical head frame_ (2xM4x8mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/13.jpg" alt="Front" width="600"/>
 
-13. Build FadeCandy board. Add an insert and mount FadeCandy board with FadeCandy holder part (M3x6mm).
+13. Build FadeCandy board. Add an insert and mount FadeCandy board with FadeCandy _holder_ part (M3x6mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/14.jpg" alt="Front" width="600"/>   
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/15.jpg" alt="Front" width="600"/>
 
 14. Build eyes.
-15. Solder cables on fadeCandy LED ring. Hot glue the cables for stability. Mount fadeCandy LED ring to Inner body part.
+15. Solder cables on FadeCandy LED ring. Hot glue the cables for stability. Mount FadeCandy LED ring to _inner body_ part.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/16.jpg" alt="Front" width="600"/>
 
-16. Hot glow the camera to the Inner body part. Make sure the camera is rotated as in the picture. Connect the camera to the Raspberry PI Zero. Mount the Raspberry PI Zero (M3x6).
+16. Hot glow the camera to the _inner body_ part. Make sure the camera is rotated as in the picture. Connect the camera to the Raspberry PI Zero. Mount the Raspberry PI Zero (M3x6).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/17.jpg" alt="Front" width="600"/>
 
-17. Build the iris mechanics. Connect all the Iris blade to the Iris gear part. Put the iris gear and the blades into iris front part. Attach the LED diffuser part and fasten it (M3x4).
+17. Build the iris mechanics. Connect all the _iris blades_ to the _iris gear_ part. Put the _iris gear_ and the blades into _iris front_ part. Attach the _LED diffuser_ part and fasten it (M3x4).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/18.jpg" alt="Front" width="600"/>
 
-18. Mount Inner body part to the Left eye servo.
+18. Mount _inner body_ part to the left eye servo.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/19.jpg" alt="Front" width="600"/>
 
-19. Add the iris mechanics into Outer body part.
+19. Add the iris mechanics into _outer body_ part.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/20.jpg" alt="Front" width="600"/>
 
-20. Insert the Inner body part into part Outer body part. 
+20. Insert the _inner body_ part into part _outer body_ part. 
 
-21. Add part Servo gear part and the iris servo and add servo cable.
+21. Add part _servo gear_ part and the iris servo and add servo cable.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/21.jpg" alt="Front" width="600"/>
 
-22. Add backplate (2xM2x8mm and 4xM2x10mm).
+22. Add _backplate_ (2xM2x8mm and 4xM2x10mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/22.jpg" alt="Front" width="600"/>
 
-23. Mount the eye on Head frame horizontal (4xM2.5x8mm).
+23. Mount the eye on _head frame horizontal_ part (4xM2.5x8mm).
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/23.jpg" alt="Front" width="600"/>
 
@@ -99,37 +99,37 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/25.jpg" alt="Front" width="600"/>
 
-26. Mount the mouth onto the Head frame horizontal.
+26. Mount the mouth onto the _head frame horizontal_ part.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/26.jpg" alt="Front" width="600"/>
 
-27. Shorten speaker cable and add angle usb connector. Add insert into speaker mount part and mount speaker mount. Attach the speaker. Connect the speaker USB to the Front USB hub.
+27. Shorten speaker cable and add angle usb connector. Add insert into _speaker mount_ part and attach it to the _vertical head frame_ part. Attach the speaker. Connect the speaker USB to the front USB hub.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/27.jpg" alt="Front" width="600"/>
 
-28. Connect cable between iris servo 1 and 2.
+28. Connect cable between iris servo left and right.
 
-29. Connect cable from Dynamixel board to XL320.
+29. Connect cable from dynamixel board to iris servo right.
 
-30. Connect the power cable (5v) to FadeCandy board.
+30. Connect the 5V power cable to the FadeCandy board.
 
-31. Connect the USB cable to fade candy.
+31. Connect the USB cable to FadeCandy.
 
 32. Connect USB to left Raspberry PI Zero.
 
 33. Connect the keystone USB connector to the right Raspberry PI Zero.
 
-34. Connect the Dynamixel board to Neck tilt servo. Connect the neck tilt servo to the Neck pan servo. Connect the neck pan servo to the left eye servo. Connect the left eye servo to the right eye servo.
+34. Connect the Dynamixel board to neck tilt servo. Connect the neck tilt servo to the neck pan servo. Connect the neck pan servo to the left eye servo. Connect the left eye servo to the right eye servo.
 
-35. Connect the FadeCandy board to all LEDs (1: Left eye, 2: Right eye, 3: Mouth 1, 4: Mouth).
+35. Connect the FadeCandy board to all LEDs (Channels. 1: Left eye, 2: Right eye, 3: Mouth 1, 4: Mouth).
 
 36. Put furniture pads under the robot.
 
-37. Mount Botton cover part and part Botton cover back (4xM4x8mm and 2xM3x6mm).
+37. Mount _botton cover_ part and part _botton cover back_ (4xM4x8mm and 2xM3x6mm).
 
-38. Mount Head front and Head back. 
+38. Mount _head front_ and _head back_. 
 
-39. Mount the Ear cover and Ear ring.
+39. Mount the _ear cover_ and _ear ring_.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/28.jpg" alt="Front" width="600"/>
 
