@@ -68,7 +68,7 @@
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/18.jpg" alt="Front" width="600"/>
 
-17. Mount _inner body_ part to the left eye servo.
+17. Mount _outer body_ part to the left eye servo.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/19.jpg" alt="Front" width="600"/>
 
