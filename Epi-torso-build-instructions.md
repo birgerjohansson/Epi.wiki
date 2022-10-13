@@ -5,7 +5,7 @@
 1. Add 18xM4 and 10xM5 threaded insert into the _bottom part_.
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/2.jpg" alt="Front" width="600"/>
-https://github.com/birgerjohansson/Epi/wiki
+
 2. Fill _weight plate_ part with something heavy. Attach _weight plate_ with _bottom_ part (6xM4x10mm).
 
 3. Attach the keystone connector frames (6xM3x6mm). Attach cable ties on the _cable plate front_ part and _cable plate back_ part. Mount the plates onto the _bottom_ part (3xM3x6mm).
@@ -30,7 +30,7 @@ https://github.com/birgerjohansson/Epi/wiki
 
 8. Mount the Dynamixel FR08-H101K set to the neck tilt servo (8xM2.5x4mm). Mount the FR08-H101K to the neck pan servo (10xM2.5x4mm). Add the servos to _horizontal head frame_ (8xM2.5X8mm).
 
-<img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/8.jpg" alt="Front" width="600"/>
+<img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/8.jpg" alt="Front" width="600"/>   
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/9.jpg" alt="Front" width="600"/>
 
@@ -210,13 +210,14 @@ https://github.com/birgerjohansson/Epi/wiki
 [Flash the SD cards for the Raspberry PI Zero](https://github.com/birgerjohansson/Epi/wiki/Epi-vision-system/)
 
 Set ID and baud rate for the Dynamixel servos protocol 2.0 using the Dynamixel Wizard application.
-| Servo (2.0)      | ID | Baudrate |
+| Servo (2.0      | ID | Baudrate |
+| ------ | ------------ | ------------ |
 | Neck tilt servo  | 2 | 3Mbit |
 | Neck pan servo   | 3 | 3Mbit |
 | Left eye servo   | 4 | 3Mbit |
 | Right eye servo  | 5 | 3Mbit |
-| Left iris servo  | 2 | 3Mbit |
-| Right iris servo | 3 | 3Mbit |
+| Left iris servo  | 2 | 1Mbit |
+| Right iris servo | 3 | 1Mbit |
 
 ### Software on the computer
 [Setup the Epi computer](https://github.com/birgerjohansson/Epi/wiki/Epi-setup)   
