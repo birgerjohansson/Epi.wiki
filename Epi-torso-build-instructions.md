@@ -205,3 +205,20 @@ https://github.com/birgerjohansson/Epi/wiki
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/EpiTorsoPlasticParts.jpg" alt="Front" width="600"/>
 
 <img src="https://github.com/birgerjohansson/Epi/raw/master/Images/EpiTorso/EpiEyePlasticParts.jpg" alt="Front" width="600"/>
+
+### Software on the robot
+[Flash the SD cards for the Raspberry PI Zero](https://github.com/birgerjohansson/Epi/wiki/Epi-vision-system/)
+
+Set ID and baud rate for the Dynamixel servos protocol 2.0 using the Dynamixel Wizard application.
+| Servo (2.0)      | ID | Baudrate |
+| Neck tilt servo  | 2 | 3Mbit |
+| Neck pan servo   | 3 | 3Mbit |
+| Left eye servo   | 4 | 3Mbit |
+| Right eye servo  | 5 | 3Mbit |
+| Left iris servo  | 2 | 3Mbit |
+| Right iris servo | 3 | 3Mbit |
+
+### Software on the computer
+[Setup the Epi computer](https://github.com/birgerjohansson/Epi/wiki/Epi-setup)   
+[Install the Ikaros framework](https://github.com/ikaros-project/ikaros/wiki/Installing)    
+[Connect and run an experiment](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-running-a-wizard-of-Oz-experiment)
