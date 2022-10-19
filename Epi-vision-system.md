@@ -112,3 +112,6 @@ Connect to uv4l server to test the configuration
 http://LeftEye.local:8080 
 http://RightEye.local:8080
 ```
+
+
+More information can be found at https://github.com/thagrol/Guides/blob/main/ethernetgadget.pdf
