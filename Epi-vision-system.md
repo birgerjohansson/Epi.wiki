@@ -1,16 +1,12 @@
 # Create image for raspberry zero
 
-1. Download and flash a SD Card with raspbian lite.   
-http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2019-04-09/2019-04-08-raspbian-stretch-lite.zip
-2. Enable SSH server
-```
-touch /Volumes/boot/ssh 
-```
-3. Add to config.txt
+1. Use Raspberry PI manager to install Raspberry PI OS lite (32Bit). Enable SSH server and set the network name to LeftEye.local. och RightEye.local.
+
+2. Add to config.txt
 ```
 echo 'dtoverlay=dwc2' >> /Volumes/boot/config.txt
 ```
-4. Add to cmdline.txt
+3. Add to cmdline.txt
 ```
 nano /Volumes/boot/cmdline.txt
 ```
