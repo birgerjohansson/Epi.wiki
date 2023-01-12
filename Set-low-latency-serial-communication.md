@@ -1,3 +1,7 @@
+230112 update
+
+This is not necessarily anymore. The latency is set by the modified dynamixelSDK. 
+
 
 _The kext driver from FTDI allow change of latency_
 
