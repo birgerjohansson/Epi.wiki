@@ -22,9 +22,9 @@ Start the server:
 ./fadecandy/server/fcserver
 ```
 
-2. [Set low latency serial communication](https://github.com/birgerjohansson/Epi/wiki/Set-low-latency-serial-communication).
+<!--2. [Set low latency serial communication](https://github.com/birgerjohansson/Epi/wiki/Set-low-latency-serial-communication).-->
 
-3. Configure the network device (eyes) that shows up when plugging in Epi. 
+2. Configure the network device (eyes) that shows up when plugging in Epi. 
 
 Set manual IP on the devices:
 
@@ -42,7 +42,7 @@ RightEye
 255.255.255.0
 ```
 
-4. [Complie a modified Dynamixel SDK ](https://github.com/ROBOTIS-GIT/DynamixelSDK).
+3. [Complie a modified Dynamixel SDK ](https://github.com/ROBOTIS-GIT/DynamixelSDK).
 
 OSX instructions:
 ```
