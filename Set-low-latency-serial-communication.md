@@ -1,13 +1,15 @@
-230112 update
+230112
 
-This is not necessarily anymore. The latency is set by the modified dynamixelSDK. 
+_This is not necessarily anymore. The latency is set by the modified dynamixelSDK._
 
+<br/> 
+Not used
+<br/><br/>
+The kext driver from FTDI allow change of latency
 
-_The kext driver from FTDI allow change of latency_
+The beta driver works if it resigned. Tested and using with the robots.
 
-_The beta driver works if it resigned. Tested and using with the robots._
-
-_**Self signed FTDI driver is used with latency set to 1ms.**_
+**Self signed FTDI driver is used with latency set to 1ms.**
 
 <br/>
 
