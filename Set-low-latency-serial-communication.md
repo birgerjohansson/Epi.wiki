@@ -1,7 +1,8 @@
-230112
+<!--230112-->
 
 _This is not necessarily anymore. The latency is set by the modified dynamixelSDK._
 
+<!--
 <br/> 
 Not used
 <br/><br/>
@@ -134,3 +135,4 @@ Reload drivers
 Check the settings:
 
 `cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer`
+-->
