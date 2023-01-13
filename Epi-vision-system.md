@@ -25,7 +25,7 @@ Right = 00:22:82:ff:ff:30 g_ether.dev_addr=00:22:82:ff:ff:32
 
 7. SSH to raspberry pi zero
 ```
-ssh pi@raspberrypi.local
+ssh pi@righteye.local
 ```
 8. Add key and repo for uv4l (www.linux-projects.org)
 ```
