@@ -5,7 +5,7 @@ _If you are using one of the Epi robot kits from [Cognitive robotics lab](https:
 
 Clone it and compile the server part. 
 
-To compile it on recent OSX there is an issue in the makefile. You have to replace two 32 bit flags to 64 flags. 
+To compile it on recent MacOS there is an issue in the makefile. You have to replace two 32 bit flags to 64 flags. 
  
 Change the Makefile to:
 
@@ -44,7 +44,7 @@ RightEye
 
 3. [Complie a modified Dynamixel SDK ](https://github.com/ROBOTIS-GIT/DynamixelSDK).
 
-OSX instructions:
+MacOS instructions:
 ```
 git clone https://github.com/birgerjohansson/DynamixelSDK.git
 cd DynamixelSDK/c++/build/Mac
