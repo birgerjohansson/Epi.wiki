@@ -29,8 +29,14 @@ ssh pi@raspberrypi.local
 ```
 8. Add key and repo for uv4l (www.linux-projects.org)
 ```
-curl http://www.linux-projects.org/listing/uv4l_repo/lpkey.asc | sudo apt-key add -
-echo "deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/stretch stretch main" | sudo tee -a /etc/apt/sources.list
+curl https://www.linux-projects.org/listing/uv4l_repo/lpkey.asc | sudo apt-key add -
+echo "deb https://www.linux-projects.org/listing/uv4l_repo/raspbian/stretch stretch main" | sudo tee /etc/apt/sources.list.d/uv4l.list
+```
+8B. Additional settings for uv4l. (https://www.linux-projects.org/uv4l/installation/)
+```
+sudo rpi-update
+echo /opt/vc/lib/ | sudo tee /etc/ld.so.conf.d/vc.conf
+sudo ldconfig
 ```
 9. Install uv4l
 ```
