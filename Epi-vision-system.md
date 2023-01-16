@@ -83,6 +83,27 @@ sudo nano /etc/uv4l/uv4l-raspicam.conf
 ```
 Change the following parameters
 
+### Raspberry zero 2 settings
+
+```
+##################################
+# raspicam driver options
+##################################
+encoding = h264
+width = 1280
+height = 720
+framerate = 45 
+...
+### image settings options:
+iso = 800
+exposure = fixedfps
+flicker = off
+awb = auto
+imgfx = none
+shutter-speed = 100
+```
+
+### Raspberry zero 1 settings
 ```
 ##################################
 # raspicam driver options
@@ -100,6 +121,7 @@ awb = auto
 imgfx = none
 shutter-speed = 100
 ```
+
 
 13. Reboot
 
