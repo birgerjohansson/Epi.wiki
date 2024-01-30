@@ -1,5 +1,6 @@
 ## Wizard of Oz experiment
 [Step by step instruction](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-running-a-wizard-of-Oz-experiment)  
+[Additional instructions](https://github.com/birgerjohansson/Epi/wiki/Additional-instructions)  
 
 ## Troubleshooting
 [Tips and tricks](https://github.com/birgerjohansson/Epi/wiki/Epi-tips-and-tricks)  
