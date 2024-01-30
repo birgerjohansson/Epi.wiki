@@ -4,7 +4,7 @@ It is possible to adjust the robot setup as you need by modifying the underlying
 
 It is also possible to connect to the Wizard of Oz setup using an HTTP request.
 
-### Trigger a recorded motion using an HTTP request
+### Trigger a recorded motion using HTTP requests
 
 This can be done by making an HTTP request to the ikaros web server. 
 
