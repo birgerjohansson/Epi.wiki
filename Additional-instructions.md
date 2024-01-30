@@ -19,7 +19,7 @@ The local IP number 127.0.0.1 can be replaced by an assigned network IP.
 
 To get direct control of the motors you need adjust the internal_control parameter for the SequenceRecorder in the /Robots/Epi/ExperimentSetup.ikg file. Setting the internal_control to 1 disable feedback from the motors and the sliders in the webUI is active instead. Changing the 6 channels to 1 will activate the sliders instead of physical movements of the robot head.
 
-You can change the slider parameter using a http request
+You can change the slider parameter using an HTTP request
 
 `http://localhost:8000/control/SR.positions/X/0/VALUE`
 
