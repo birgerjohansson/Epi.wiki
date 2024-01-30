@@ -14,6 +14,7 @@ X is the sequence. 0 Is the first sequence.
 
 The local IP number 127.0.0.1 can be replaced by an assigned network IP.
 
+https://github.com/birgerjohansson/Epi/assets/512943/801425f4-af92-406f-b7ae-8408931b41fd
 
 ### Controlling the motors/leds/sound directly using an external software using HTTP requests
 
