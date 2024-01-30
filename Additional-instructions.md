@@ -1,8 +1,12 @@
-_**This instructions are additional and not recommended for most users.**_
+_**These instructions are additional and not recommended for most users.**_
+
+It is possible to adjust the robot setup as you need by modifying the underlying Ikaros framework https://github.com/ikaros-project/ikaros. It has modules for communication using YARP, MIDI and also over socket.
+
+It is also possible to connect to the Wizard of Oz setup using an HTTP request.
 
 ### Trigger a recorded motion using a http request
 
-This can be done by making a http request to the ikaros web server. 
+This can be done by making an HTTP request to the ikaros web server. 
 
 `http://127.0.0.1:8000/command/SR.trig/X/0/0`
 
@@ -13,11 +17,13 @@ The local IP number 127.0.0.1 can be replaced by an assigned network IP.
 
 ### Controlling the motors/leds/sound directly using an external software using http requests.
 
-Setting the mode to in the 
+To get direct control of the motors you need adjust the internal_control parameter for the SequenceRecorder in the /Robots/Epi/ExperimentSetup.ikg file. Setting the internal_control to 1 disable feedback from the motors and the sliders in the webUI is active instead. Changing the 6 numbers to 1 will activate the sliders instead of physical movements of the robot head.
+
+You can change the slider parameter using a http request
 
 `http://localhost:8000/control/SR.positions/X/0/VALUE`
 
-
+X is the channel.
 
 		0 = Neck tilt
 		1 = Neck pan
@@ -52,17 +58,15 @@ Setting the mode to in the
 Will make the robot tilt its head 30 degrees.
 
 ### Using the camera of the robot's eyes
-Grabbing the camera stream is possible form an external software. 
+Grabbing the camera stream is possible from an external software. There are two ways of doing this.
 
-There are two ways of doing this.
-
-**1. Get the camera stream from the raspberry pi’s mounted in the eyes.** The server providing the stream is the UV4L. More information about the stream can be found at https://www.linux-projects.org/
+**1. Get the camera stream from the raspberry Pi’s mounted in the eyes.** The server providing the stream is the UV4L. More information about the stream can be found at https://www.linux-projects.org/
 
 Left eye
 
 `http://192.168.10.2:8080` 
 
-Right eye. Using the right eye needs a second USB cable to be connected to the robot.
+Right eye. To use the right eye, a second USB cable needs to be connected to the robot.
 
 `http://192.168.30.2:8080` 
 
