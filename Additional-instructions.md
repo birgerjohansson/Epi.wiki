@@ -4,7 +4,7 @@ It is possible to adjust the robot setup as you need by modifying the underlying
 
 It is also possible to connect to the Wizard of Oz setup using an HTTP request.
 
-### Trigger a recorded motion using a http request
+### Trigger a recorded motion using an HTTP request
 
 This can be done by making an HTTP request to the ikaros web server. 
 
@@ -15,7 +15,7 @@ X is the sequence. 0 Is the first sequence.
 The local IP number 127.0.0.1 can be replaced by an assigned network IP.
 
 
-### Controlling the motors/leds/sound directly using an external software using http requests.
+### Controlling the motors/leds/sound directly using an external software using HTTP requests
 
 To get direct control of the motors you need adjust the internal_control parameter for the SequenceRecorder in the /Robots/Epi/ExperimentSetup.ikg file. Setting the internal_control to 1 disable feedback from the motors and the sliders in the webUI is active instead. Changing the 6 numbers to 1 will activate the sliders instead of physical movements of the robot head.
 
