@@ -48,6 +48,7 @@ MacOS instructions:
 ```
 git clone https://github.com/birgerjohansson/DynamixelSDK.git
 cd DynamixelSDK/c++/build/Mac
+cmake .
 make
 sudo make install
 ```
