@@ -48,17 +48,17 @@ X is the channel.
 		20 = Eyes (g)
 		21 = Eyes (b)
 		22 = Eyes (int)
-		23 = Eyes (r)
-		24 = Eyes (g)
-		25 = Eyes (b)
-		26 = Eyes (int)
+		23 = Month (r)
+		24 = Month (g)
+		25 = Month (b)
+		26 = Month (int)
 		27 = Sound
 
 `http://localhost:8000/control/SR.positions/0/0/30`
 Will make the robot tilt its head 30 degrees.
 
-`http://localhost:8000/control/SR.positions/23/0/1`
-Will set the red channel for the eyes to maximum.
+`http://localhost:8000/control/SR.positions/21/0/0.5`
+Will set the blue channel for the eyes to half.
 
 https://github.com/birgerjohansson/Epi/assets/512943/801425f4-af92-406f-b7ae-8408931b41fd
 
