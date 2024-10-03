@@ -57,7 +57,13 @@ X is the channel.
 `http://localhost:8000/control/SR.positions/0/0/30`
 Will make the robot tilt its head 30 degrees.
 
+`http://localhost:8000/control/SR.positions/23/0/1`
+Will set the red channel for the eyes to maximum.
+
 https://github.com/birgerjohansson/Epi/assets/512943/801425f4-af92-406f-b7ae-8408931b41fd
+
+### Send text for Epi to say. 
+Instructions will be added soon.
 
 
 ### Using the camera of the robot's eyes
