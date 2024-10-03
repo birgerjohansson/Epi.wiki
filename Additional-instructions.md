@@ -48,10 +48,10 @@ X is the channel.
 		20 = Eyes (g)
 		21 = Eyes (b)
 		22 = Eyes (int)
-		23 = Month (r)
-		24 = Month (g)
-		25 = Month (b)
-		26 = Month (int)
+		23 = Mouth (r)
+		24 = Mouth (g)
+		25 = Mouth (b)
+		26 = Mouth (int)
 		27 = Sound
 
 `http://localhost:8000/control/SR.positions/0/0/30`
