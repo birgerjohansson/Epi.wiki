@@ -62,7 +62,7 @@ Will set the red channel for the eyes to maximum.
 
 https://github.com/birgerjohansson/Epi/assets/512943/801425f4-af92-406f-b7ae-8408931b41fd
 
-### Send text for Epi to say. 
+### Send text for Epi to say
 Instructions will be added soon.
 
 
