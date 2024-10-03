@@ -25,6 +25,11 @@ DYLD_LIBRARY_PATH=/usr/local/lib /Users/epi/Code/ikaros/Bin/ikaros /Users/epi/Co
 ```
 Change the last argument of the command to match your Epi.
 
+If you using ikaros-2 you need to use this command instead.
+```
+/Users/epi/Code/ikaros-2/Bin/ikaros /Users/epi/Code/ikaros-2/Robots/Epi/ExperimentSetup.ikg -t -r25 EpiName=EpiOrange
+```
+
 <!--![Ikaros terminal](https://github.com/birgerjohansson/Epi/blob/master/Images/Terminal_Ikaros.png?raw=true)-->
 
 ### 3. Open the user interface
