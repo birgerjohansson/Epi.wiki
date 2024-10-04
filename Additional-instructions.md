@@ -63,8 +63,10 @@ Will set the blue channel for the eyes to half.
 https://github.com/birgerjohansson/Epi/assets/512943/801425f4-af92-406f-b7ae-8408931b41fd
 
 ### Send text for Epi to say
-Instructions will be added soon.
+`http://localhost:8000/command/EpiSpeech.say/0/0/hello_there._what_time_is_it_today`
+Will make Epi say: Hello there. What time is it today
 
+The http text needs to be URL-encoded or you could use the _ instead of spaces in the text.
 
 ### Using the camera of the robot's eyes
 Grabbing the camera stream is possible from an external software. There are two ways of doing this.
