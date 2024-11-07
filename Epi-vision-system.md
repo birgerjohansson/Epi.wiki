@@ -1,6 +1,6 @@
 # Create image for raspberry zero
 
-1. Use Raspberry PI manager to install Raspberry PI OS lite (32Bit). Enable SSH server and set the network name to LeftEye.local. och RightEye.local.
+1. Use Raspberry PI manager to install Raspberry PI OS lite (32Bit). Enable SSH server and set the network name to LeftEye.local. and RightEye.local.
 
 2. Add to config.txt
 ```
