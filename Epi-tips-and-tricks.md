@@ -1,6 +1,3 @@
-### Simulate robot
-It is possible to simulate the robot using argument simulateRobot=true. It also possible to simulate the vision system by setting simulateVision=true. 
-
 ### Checklist for troubleshooting: 
 
 1. If Ikaros outputs a lot of lagging. Disconnect the robot and reboot the computer. Make sure the [low latency](https://github.com/birgerjohansson/Epi/wiki/Set-low-latency-serial-communication) is set for the FTDI driver.
