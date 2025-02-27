@@ -61,6 +61,18 @@ Will make the robot tilt its head 30 degrees.
 Will set the blue channel for the eyes to half.
 
 https://github.com/birgerjohansson/Epi/assets/512943/801425f4-af92-406f-b7ae-8408931b41fd
+### Adding your own audio files
+
+1. Copy you new audio files to Robots/Epi/Sounds
+2. Add the new files to the soundOut module in Robots/Epi/EpiMinimal.ikg. This is done by adding or replacing the sounds parameter.
+
+```
+	<module
+	    class = "SoundOutput"
+		name = "SoundOutput"
+		sounds  = "Sounds/NewSound1.mp4, Sounds/NewSound2.mp3, Sounds/NewSound2.wav"
+	/>
+```
 
 ### Send text for Epi to say
 `http://localhost:8000/command/EpiSpeech.say/0/0/hello_there._what_time_is_it_today`
