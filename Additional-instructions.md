@@ -63,8 +63,8 @@ Will set the blue channel for the eyes to half.
 https://github.com/birgerjohansson/Epi/assets/512943/801425f4-af92-406f-b7ae-8408931b41fd
 ### Adding your own audio files
 
-1. Copy you new audio files to Robots/Epi/Sounds
-2. Add the new files to the soundOut module in Robots/Epi/EpiMinimal.ikg. This is done by adding or replacing the sounds parameter.
+1. Copy you new audio files to /Users/epi/Code/ikaros-2/Robots/Epi/Sounds/
+2. Add the new files to the soundOut module in /Users/epi/Code/ikaros-2/Robots/Epi/EpiMinimal.ikg. This is done by adding or replacing the sounds parameter.
 
 ```
 	<module
