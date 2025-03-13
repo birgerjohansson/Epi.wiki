@@ -1,28 +1,7 @@
 _If you are using one of the Epi robot kits from [Cognitive robotics lab](https://www.crl.lu.se) these instructions has already been applied._
+1. Install libusb using brew (used to control the LED on Epi).
 
-1. [Compile the fadecandy server for controlling the LED](https://github.com/scanlime/fadecandy).
-
-
-Clone it and compile the server part. 
-
-To compile it on recent MacOS there is an issue in the makefile. You have to replace two 32 bit flags to 64 flags. 
- 
-Change the Makefile to:
-
-```
-ifeq ($(UNAME), Darwin)
-# Mac OS X (64-bit build)
-LDFLAGS += -m64
-CPPFLAGS += -m64 -DHAVE_POLL_H
-```
-
-Start the server:
-
-```
-./fadecandy/server/fcserver
-```
-
-<!--2. [Set low latency serial communication](https://github.com/birgerjohansson/Epi/wiki/Set-low-latency-serial-communication).-->
+`brew install libusb`
 
 2. Configure the network device (eyes) that shows up when plugging in Epi. 
 
