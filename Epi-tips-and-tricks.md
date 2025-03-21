@@ -9,3 +9,4 @@
 7. If the sound is not outputted on the robot make sure the sound settings is set to USB on sound settings for your operation system.
 8. If you have flickering LEDs check the cables.
 9. If you want to run the Ikaros system in simulation mode use parameter simulateRobot=True. This feature may be renamed ot removed.
+10. If there is no light in the eyes and mouth. Check that the fcserver is running. Open a terminal and enter fcserver
