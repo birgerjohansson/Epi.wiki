@@ -26,14 +26,14 @@ The user interface contains 4 parts
 
 ### Channel control
 In this area you can control each of the channels. 
-<img width="2000" alt="Safari_Ikaros_control_area_channels" src="https://github.com/user-attachments/assets/f5940351-1ce4-4468-b42a-736b4c1fc58b" />
+<img width="2000" alt="Safari_Ikaros_control_area_channels" src="https://github.com/user-attachments/assets/f8884476-4f31-49d1-b09c-7fdf3d7d8623" />
 
 * Channel mode, sets the mode each channel. Right to left. Lock (Lock the value of the channel), Play (play the recoded sequence), Record and pass though (outputs the same value as input). 
 * Playback control, Slider for each channel. Lights, sound and pupil motor is controlled using the sliders the rest is control using manual feedback onto the robot. The sound slider triggers a sound in vektor. -1 = No sound. 
 
 ### Sequence view
 This area is showing how the values change in the sequence. For long sequence this view is disable due risk of lagging the browser.
-<img width="2000" alt="Safari_Ikaros_control_sequences_view" src="https://github.com/user-attachments/assets/3093fb3e-06f8-4283-9c53-7f768e6ffbe3" />
+<img width="2000" alt="Safari_Ikaros_control_sequences_view" src="https://github.com/user-attachments/assets/c1f0d27b-5905-41ac-a979-c13965dc6385" />
 
 * Time slider, can be used to go back and forth in the sequence.
 * Time stepper, can be used to step back and forth in the sequence. It can also be used to extend the sequence with recording using key frames.
@@ -41,7 +41,7 @@ This area is showing how the values change in the sequence. For long sequence th
 
 ### System control
 At the very top of the webpage is the controls for the underlying Ikaros system.
-<img width="2000" alt="Safari_Ikaros_control_area_system" src="https://github.com/user-attachments/assets/b86fc390-5cb2-42bb-bbdc-bc6aadb5d2f5" />
+<img width="2000" alt="Safari_Ikaros_control_area_system" src="https://github.com/user-attachments/assets/3a3690bc-15ea-4c12-9128-1ac4ddb8aaf1" />
 
 * View chooser, to the left you can navigate between different views. There is one record view and one playback view but you can define your own views.
 * Inspector of the Ikaros, on the right you can watch logs from the Ikaros system, edit the views or see statistic. Here is also where you can shut down the system. Warning. In ikaros 2 you can not restart ikaros using the web interface instad you must manually start ikaros from the terminal.
