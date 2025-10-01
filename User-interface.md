@@ -18,13 +18,31 @@ The user interface contains 4 parts
 * Visualisation of the robot
 
 ### Control area of the user interface
+<img width="2000" alt="Safari_Ikaros_control_area_user_interface" src="https://github.com/user-attachments/assets/bc4e600d-baa1-4c2c-b4ba-b76bbeb091e7" />
+
 * File control, create, open and save files with multiple motion sequences. Warning! Make sure not to overwrite a file. No warning is given if a name has the same name.
 * Sequence control, each file loaded using the file control contains multiple sequences. Use the dropdown menu to change the current used sequence or user the buttons to rename a sequence or clear the data in a sequence.
 * Playback control, the navigation control in order left to right. Go to start, go to previous key frame, stop, play, pause, record, go to next key frame, to to start, loop the sequence between marked start to marked stop. The playback control is also showing the current time in the sequence. more advanced bottons is placed to the right of the time display. From right to left: Create key frame at current time, remove keyframe at current time, set mark start, set mark end, crop everything outside except between mark start och mark end, delete everything between mark start and mark end (avoid using this feature). 
 
+### Channel control
+In this area you can control each of the channels. 
+<img width="2000" alt="Safari_Ikaros_control_area_channels" src="https://github.com/user-attachments/assets/f5940351-1ce4-4468-b42a-736b4c1fc58b" />
 
-### Top of the user interface
-* View chooser
+* Channel mode, sets the mode each channel. Right to left. Lock (Lock the value of the channel), Play (play the recoded sequence), Record and pass though (outputs the same value as input). 
+* Playback control, Slider for each channel. Lights, sound and pupil motor is controlled using the sliders the rest is control using manual feedback onto the robot. The sound slider triggers a sound in vektor. -1 = No sound. 
 
-* Inspector of the ikaros
+### Sequence view
+This area is showing how the values change in the sequence. For long sequence this view is disable due risk of lagging the browser.
+<img width="2000" alt="Safari_Ikaros_control_sequences_view" src="https://github.com/user-attachments/assets/3093fb3e-06f8-4283-9c53-7f768e6ffbe3" />
+
+* Time slider, can be used to go back and forth in the sequence.
+* Time stepper, can be used to step back and forth in the sequence. It can also be used to extend the sequence with recording using key frames.
+
+
+### System control
+At the very top of the webpage is the controls for the underlying Ikaros system.
+<img width="2000" alt="Safari_Ikaros_control_area_system" src="https://github.com/user-attachments/assets/b86fc390-5cb2-42bb-bbdc-bc6aadb5d2f5" />
+
+* View chooser, to the left you can navigate between different views. There is one record view and one playback view but you can define your own views.
+* Inspector of the Ikaros, on the right you can watch logs from the Ikaros system, edit the views or see statistic. Here is also where you can shut down the system. Warning. In ikaros 2 you can not restart ikaros using the web interface instad you must manually start ikaros from the terminal.
 
