@@ -1,6 +1,6 @@
 ## Wizard of Oz experiment
 [Connect and start Epi](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-starting-Epi)  
-[Step by step instruction for experiment](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-running-wizard-of-oz-experiment)  
+[Running an experiment](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-running-wizard-of-oz-experiment)  
 [Additional instructions](https://github.com/birgerjohansson/Epi/wiki/Additional-instructions)  
 
 ## Troubleshooting
