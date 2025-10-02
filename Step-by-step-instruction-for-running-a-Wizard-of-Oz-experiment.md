@@ -1,4 +1,4 @@
-# Step by step instructions for using the user interface.
+# User interface
 
 _When you completed the step by step instructions for starting the robot you will use the web browser to control the robot._
 
