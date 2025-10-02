@@ -3,7 +3,7 @@
 _Before you can use the user interface make sure that Epi is [connected and started](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-starting-Epi)_
 
 
-## Step 1: Create an file for your recordings
+## Step 1: Create a file for your recordings
 Create a new file for your experiment. Remember to save the file. There is no autosave features inplemented. Save the files as soon as you recorded anything new.
 
 https://github.com/user-attachments/assets/bf62598d-29bc-499a-b1e4-da939e71b5a3
