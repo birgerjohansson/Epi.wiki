@@ -1,6 +1,6 @@
 # User interface
 
-_Make sure Epi is [connected and started](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-starting-Epi)_
+_Before you can use the user interface make sure that Epi is [connected and started](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-starting-Epi)_
 
 
 ## Step 1: Create an file for your recordings
