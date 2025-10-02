@@ -1,6 +1,7 @@
 # User interface
 
-_When you completed the step by step instructions for starting the robot you will use the web browser to control the robot._
+_Make sure Epi is connected and started [Connect and start Epi](https://github.com/birgerjohansson/Epi/wiki/Step-by-step-instruction-for-starting-Epi)_
+
 
 ## Step 1: Create an file for your recordings
 Create a new file for your experiment. Remember to save the file. There is no autosave features inplemented. Save the files as soon as you recorded anything new.
