@@ -104,3 +104,9 @@ RGB image in data:image/jpeg;base64 format
 
 `http://localhost:8000/update?data=Epi.LeftEye%23LOW_INTENSITY.OUTPUT%3Agray`
 
+* Starting fadecandy server (only ikaros-2) *
+
+Manually start the fadecandy server. 
+
+`/Users/epi/Code/fadecandy/server/fcserver `
+ 
